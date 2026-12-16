@@ -1,62 +1,30 @@
 # Episode 001 — astral-sh/uv
 
-> **★ 34,500 stars** · `Rust` · `MIT` · Official Repo: [astral-sh/uv](https://github.com/astral-sh/uv)
+> **★ 93,307 stars** · `Rust` · `Apache-2.0` · Official Repo: [astral-sh/uv](https://github.com/astral-sh/uv)
 
-Ultra-fast Python package & project manager written in Rust (10x–100x faster than pip)
+Extremely fast Python package & project manager written in Rust by Astral (10–100x faster than pip with warm cache)
 
 ## 📺 Video Tutorials
 
 - **YouTube Short (Quick Overview):** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
 - **Full Setup Walkthrough:** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
 
-## 🧭 Setup Flow
-
-```mermaid
-flowchart LR
-    S1["1. Init Project"]
-    S2["2. Add Packages"]
-    S1 --> S2
-    S3["3. Run Code"]
-    S2 --> S3
-```
-
-### Step 1: Init Project
-Generates pyproject.toml & lockfile
-
-```bash
-uv init my-app
-```
-
-### Step 2: Add Packages
-Resolves & pins exact versions
-
-```bash
-uv add httpx
-```
-
-### Step 3: Run Code
-Auto-syncs env before running
-
-```bash
-uv run main.py
-```
-
 ## ⚡ Quick Install Commands
 
 ```bash
-pip install uv && uv venv
-uv pip install fastapi uvicorn --system
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv init my-app && uv add ruff
 ```
 
 **Flag & Command Breakdown:**
-- `uv venv` — Instant isolated environment
-- `--system` — Optional global install
+- `uv.lock` — Universal cross-platform lockfile
+- `uv run` — Auto-syncs env before execution
 
 ## ✅ Key Highlights
 
-- Replaces pip, venv, and pip-tools
-- Deterministic uv.lock across machines
-- Full Windows, macOS & Linux support
+- Replaces pip, pip-tools, pipx, poetry & pyenv
+- Note: Migrating teams adopt uv.lock & pyproject.toml
+- macOS, Linux & Windows (Apache-2.0)
 
 ---
 Curated by **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)** ([GitHub](https://github.com/MeowRepoLab)) · Original project by [astral-sh/uv](https://github.com/astral-sh/uv)
