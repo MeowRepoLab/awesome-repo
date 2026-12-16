@@ -4,11 +4,6 @@
 
 Fair-code workflow automation platform with native AI agents and 1,500+ integrations
 
-## 📺 Video Tutorials
-
-- **YouTube Short (Quick Overview):** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-- **Full Setup Walkthrough:** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-
 ## ⚡ Quick Install Commands
 
 ```bash

@@ -4,11 +4,6 @@
 
 Self-hosted ChatGPT-style web UI for local Ollama models and OpenAI-compatible APIs
 
-## 📺 Video Tutorials
-
-- **YouTube Short (Quick Overview):** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-- **Full Setup Walkthrough:** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-
 ## ⚡ Quick Install Commands
 
 ```bash

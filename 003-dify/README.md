@@ -4,11 +4,6 @@
 
 Visual builder for production AI agents, RAG pipelines, and workflow APIs
 
-## 📺 Video Tutorials
-
-- **YouTube Short (Quick Overview):** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-- **Full Setup Walkthrough:** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-
 ## ⚡ Quick Install Commands
 
 ```bash
