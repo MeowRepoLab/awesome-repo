@@ -1,2 +1,20 @@
-# awesome-repo
-Curated setup guides, install scripts, and configuration files for top open-source GitHub repositories featured 
+# 🐱 awesome-repo — Curated GitHub Gems & Setup Guides
+
+Curated setup guides, install commands, and step-by-step workflows for high-impact open-source GitHub repositories (5k+ stars & rising gems) featured on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**.
+
+### 🔍 How to Find a Repo From YouTube
+
+1. Match the **Episode number (`001`, `002`, ...)** or repo name in the index below.
+2. Click **Setup Folder** to copy-paste commands and view the setup flow diagram.
+
+## 📚 Featured Repositories Index
+
+<!-- MEOWREPOLAB_TABLE_START -->
+
+| Episode | Repository                                                | What It Does                                                                           | Video Guide                                         | Setup Folder                        |
+| :------ | :-------------------------------------------------------- | :------------------------------------------------------------------------------------- | :-------------------------------------------------- | :---------------------------------- |
+| `001`   | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 34.5k) | Ultra-fast Python package & project manager written in Rust (10x–100x faster than pip) | [Pending Link](http://www.youtube.com/@MeowRepoLab) | [📂 `./001-uv`](./001-uv/README.md) |
+
+<!-- MEOWREPOLAB_TABLE_END -->
+
+---
