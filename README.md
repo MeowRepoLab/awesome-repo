@@ -3,6 +3,7 @@
 Curated setup guides, install commands, and step-by-step workflows for high-impact open-source GitHub repositories (5k+ stars & rising gems) featured on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**.
 
 ### 🔍 How to Find a Repo From YouTube
+
 1. Match the **Episode number (`001`, `002`, ...)** or repo name in the index below.
 2. Click **Setup Folder** to copy-paste commands and view the setup flow diagram.
 
@@ -12,7 +13,16 @@ Curated setup guides, install commands, and step-by-step workflows for high-impa
 | Episode | Repository | What It Does | Video Guide | Setup Folder |
 | :--- | :--- | :--- | :--- | :--- |
 | `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual builder for production AI agents, RAG pipelines, and LLM workflows | [Pending Link](http://www.youtube.com/@MeowRepoLab) | [📂 `./003-dify`](./003-dify/README.md) |
+| `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted ChatGPT-style web interface for Ollama, OpenAI APIs, and local AI models | [Pending Link](http://www.youtube.com/@MeowRepoLab) | [📂 `./002-open-webui`](./002-open-webui/README.md) |
 <!-- MEOWREPOLAB_TABLE_END -->
 
 ---
 💡 Watch the 45-second Shorts on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**, then open any folder above to install in minutes.
+
+| Episode | Repository                                                | What It Does                                                                           | Video Guide                                         | Setup Folder                        |
+| :------ | :-------------------------------------------------------- | :------------------------------------------------------------------------------------- | :-------------------------------------------------- | :---------------------------------- |
+| `001`   | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 34.5k) | Ultra-fast Python package & project manager written in Rust (10x–100x faster than pip) | [Pending Link](http://www.youtube.com/@MeowRepoLab) | [📂 `./001-uv`](./001-uv/README.md) |
+
+<!-- MEOWREPOLAB_TABLE_END -->
+
+---
