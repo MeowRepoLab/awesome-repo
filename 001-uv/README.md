@@ -4,11 +4,6 @@
 
 Extremely fast Python package & project manager written in Rust by Astral (10–100x faster than pip with warm cache)
 
-## 📺 Video Tutorials
-
-- **YouTube Short (Quick Overview):** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-- **Full Setup Walkthrough:** [Pending Link] — [MeowRepoLab](http://www.youtube.com/@MeowRepoLab)
-
 ## ⚡ Quick Install Commands
 
 ```bash
