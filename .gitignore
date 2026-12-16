@@ -1,0 +1,25 @@
+# Local heavy video/audio workspace (never push to GitHub)
+workspace/
+output/
+
+# Media and render artifacts
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.srt
+*.vtt
+*.words.json
+timeline.json
+qa_report.json
+
+# Python / Node / OS clutter
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
