@@ -1,10 +1,23 @@
-# 🐱 awesome-repo — Curated GitHub Gems & Setup Guides
+# 🐱 awesome-repo — Curated Developer Tools & Setup Guides
 
-Curated setup guides, install commands, and step-by-step workflows for high-impact open-source GitHub repositories (5k+ stars & rising gems) featured on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**.
+Practical setup guides, verified install commands, and honest trade-offs for high-impact developer tools featured on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**. The collection includes open-source, fair-code, and source-available projects; always check each project's own license before adopting it.
 
 ### 🔍 How to Find a Repo From YouTube
 1. Match the **Episode number (`001`, `002`, ...)** or repo name in the index below.
 2. Click **Setup Folder** to copy-paste commands and view the setup flow diagram.
+
+## 🎬 Video Formats
+
+Each episode is useful on its own. We do not imply that every featured tool is a dependency of the others.
+
+- **Shorts:** One repository, one practical problem, one independent quick demo.
+- **Overview (90–120 seconds, every two weeks):** A role map such as *“5 Self-Hosted AI Tools: What Each One Does”*. It compares when to choose each tool; it is not a plug-and-play installation bundle.
+- **Full setup walkthrough:** One tool per video with prerequisites, installation, a real demo, and common failure points.
+- **Tested integration walkthrough:** Published only after a reproducible, end-to-end flow has been tested with real input and output. The exact tools, versions, and connection method are documented in that episode.
+
+### About the current five-tool overview
+
+Episodes 001–005 cover different jobs: Python project tooling (uv), local chat UI (Open WebUI), AI app building (Dify), automation (n8n), and web-data extraction (Firecrawl). Some can be connected in a tested workflow, but they are not one mandatory stack. For example, Open WebUI and Dify can overlap in user-facing AI work, while uv is useful for custom Python projects rather than a runtime requirement for the Docker-based tools.
 
 ## 📚 Featured Repositories Index
 
