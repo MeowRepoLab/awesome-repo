@@ -10,11 +10,9 @@ Curated setup guides, install commands, and step-by-step workflows for high-impa
 ## 📚 Featured Repositories Index
 
 <!-- MEOWREPOLAB_TABLE_START -->
-
-| Episode | Repository                                                | What It Does                                                                           | Video Guide                                         | Setup Folder                        |
-| :------ | :-------------------------------------------------------- | :------------------------------------------------------------------------------------- | :-------------------------------------------------- | :---------------------------------- |
-| `001`   | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 34.5k) | Ultra-fast Python package & project manager written in Rust (10x–100x faster than pip) | [Pending Link](http://www.youtube.com/@MeowRepoLab) | [📂 `./001-uv`](./001-uv/README.md) |
-
+| Episode | Repository | What It Does | Video Guide | Setup Folder |
+| :--- | :--- | :--- | :--- | :--- |
+| `001` | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 93.3k) | Extremely fast Python package & project manager written in Rust by Astral (10–100x faster than pip) | [Pending Link](http://www.youtube.com/@MeowRepoLab) | [📂 `./001-uv`](./001-uv/README.md) |
 <!-- MEOWREPOLAB_TABLE_END -->
 
 ---
