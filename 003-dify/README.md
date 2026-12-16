@@ -12,8 +12,11 @@ Visual builder for production AI agents, RAG pipelines, and workflow APIs
 ## ⚡ Quick Install Commands
 
 ```bash
-cd dify/docker && cp .env.example .env && openssl rand -hex 32
-docker compose up -d && docker compose ps --all
+cd dify/docker && cp .env.example .env \
+  && openssl rand -hex 32
+# Paste generated hex output into DIFY_AGENT_LOCAL_SANDBOX_AUTH_TOKEN in .env
+docker compose up -d \
+  && docker compose ps --all
 ```
 
 **Flag & Command Breakdown:**
