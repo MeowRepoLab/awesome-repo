@@ -19,7 +19,6 @@ Curated setup guides, install commands, and step-by-step workflows for high-impa
 <!-- MEOWREPOLAB_TABLE_END -->
 
 ---
-💡 Watch the 45-second Shorts on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**, then open any folder above to install in minutes.
 
 | Episode | Repository                                                | What It Does                                                                           | Video Guide                                         | Setup Folder                        |
 | :------ | :-------------------------------------------------------- | :------------------------------------------------------------------------------------- | :-------------------------------------------------- | :---------------------------------- |
