@@ -2,118 +2,287 @@
 
 Practical setup guides, verified install commands, and honest trade-offs for high-impact developer tools featured on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**. The collection includes open-source, fair-code, and source-available projects; always check each project's own license before adopting it.
 
-Curating genuinely useful open-source repos and cool tools.
+### 🔍 Find a Repository From YouTube
 
-If you find something helpful here, consider dropping a ⭐ — thanks for stopping by, and have a great day!
+Match the episode number or repository name mentioned on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**, then open its setup folder below. A guide only gains a video link after that video is published.
 
-### 🔍 How to Find a Repo From YouTube
- **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**.
+## 🧭 Browse by Topic
+
+Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
+
+## 🧭 Browse by Topic
+
+Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
+
+## 🧭 Browse by Topic
+
+Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
+
+<!-- MEOWREPOLAB_CATEGORIES_START -->
+### Quick Jump
+
+[AI, Models & Agents](#category-ai-models-agents) · [Developer Workflow & Performance](#category-developer-workflow-performance) · [Automation, Apps & Workflows](#category-automation-apps-workflows) · [Data, Search & Knowledge](#category-data-search-knowledge) · [Platform, Infrastructure & Security](#category-platform-infrastructure-security)
+
+<a id="category-ai-models-agents"></a>
+<details>
+<summary><strong>AI, Models & Agents</strong> — Models, local inference, AI agents, agent tooling, and LLM-specific efficiency (34 repos)</summary>
+
+| Episode | Repository | What It Does | Setup Folder |
+| :--- | :--- | :--- | :--- |
+| `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted chat interface for Ollama, local models, and compatible APIs. | [📂 `./002-open-webui`](./002-open-webui/README.md) |
+| `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual platform for AI apps, RAG pipelines, and workflow APIs. | [📂 `./003-dify`](./003-dify/README.md) |
+| `009` | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (★ 188.5k) | AI agent platform for research, content, sales, and operations workflows. | [📂 `./009-autogpt`](./009-autogpt/README.md) |
+| `011` | [ruvnet/RuView](https://github.com/ruvnet/RuView) (★ 107.6k) | WiFi-based spatial sensing for presence detection and vital-sign monitoring. | [📂 `./011-ruview`](./011-ruview/README.md) |
+| `017` | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (★ 273.6k) | Tool-using AI agent with memory designed to improve through long-running work. | [📂 `./017-hermes-agent`](./017-hermes-agent/README.md) |
+| `020` | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (★ 165.4k) | Browser UI for running Stable Diffusion image generation locally. | [📂 `./020-stable-diffusion-webui`](./020-stable-diffusion-webui/README.md) |
+| `030` | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) (★ 157.3k) | Visual builder for AI agents, RAG pipelines, and deployments. | [📂 `./030-langflow`](./030-langflow/README.md) |
+| `037` | [ollama/ollama](https://github.com/ollama/ollama) (★ 190.4k) | Run and manage local language models on your machine. | [📂 `./037-ollama`](./037-ollama/README.md) |
+| `038` | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) (★ 48.4k) | Self-hosted personal AI assistant and multi-agent task harness. | [📂 `./038-cowagent`](./038-cowagent/README.md) |
+| `039` | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (★ 50.1k) | Persistent code intelligence graph for AI agents and developers. | [📂 `./039-codebase-memory-mcp`](./039-codebase-memory-mcp/README.md) |
+| `045` | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (★ 41.4k) | Multi-agent orchestration toolkit for Claude Code teams. | [📂 `./045-oh-my-claudecode`](./045-oh-my-claudecode/README.md) |
+| `046` | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★ 29.1k) | Computer-use command-line interface for AI agents across desktop workflows. | [📂 `./046-agent-desktop`](./046-agent-desktop/README.md) |
+| `047` | [unslothai/unsloth](https://github.com/unslothai/unsloth) (★ 84.4k) | Faster local training and inference for LLMs and diffusion models. | [📂 `./047-unsloth`](./047-unsloth/README.md) |
+| `048` | [huggingface/transformers](https://github.com/huggingface/transformers) (★ 169.9k) | Machine-learning library for transformer models across text, vision, audio, and multimodal tasks. | [📂 `./048-transformers`](./048-transformers/README.md) |
+| `052` | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) (★ 151.6k) | Node-based interface for building Stable Diffusion workflows locally. | [📂 `./052-comfyui`](./052-comfyui/README.md) |
+| `053` | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) (★ 28.5k) | Test, red-team, and evaluate prompts, agents, and RAG systems. | [📂 `./053-promptfoo`](./053-promptfoo/README.md) |
+| `055` | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) (★ 110k) | Terminal-based Gemini AI agent for developer workflows. | [📂 `./055-gemini-cli`](./055-gemini-cli/README.md) |
+| `057` | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) (★ 44.2k) | Self-hosted AI penetration testing system with evidence-backed findings. | [📂 `./057-artex`](./057-artex/README.md) |
+| `059` | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (★ 161.8k) | Builds queryable knowledge graphs from codebases, docs, schemas, and PDFs. | [📂 `./059-graphify`](./059-graphify/README.md) |
+| `064` | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) (★ 31.2k) | Autonomous research agent that gathers and synthesizes web information. | [📂 `./064-gpt-researcher`](./064-gpt-researcher/README.md) |
+| `065` | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) (★ 95.7k) | AI development platform for autonomous coding agents. | [📂 `./065-openhands`](./065-openhands/README.md) |
+| `069` | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (★ 150.9k) | Framework for building applications with LLMs and agents. | [📂 `./069-langchain`](./069-langchain/README.md) |
+| `070` | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) (★ 38.4k) | Personal AI assistant supporting multiple chat channels. | [📂 `./070-qwenpaw`](./070-qwenpaw/README.md) |
+| `071` | [topoteretes/cognee](https://github.com/topoteretes/cognee) (★ 34k) | Agent memory SDK for persistent knowledge and retrieval. | [📂 `./071-cognee`](./071-cognee/README.md) |
+| `074` | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) (★ 90.1k) | CLI proxy that reduces LLM token use in developer commands. | [📂 `./074-rtk`](./074-rtk/README.md) |
+| `076` | [1jehuang/jcode](https://github.com/1jehuang/jcode) (★ 22.7k) | Rust coding-agent harness for high-throughput multi-agent workflows. | [📂 `./076-jcode`](./076-jcode/README.md) |
+| `079` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (★ 127.1k) | Local proxy and skill for reducing coding-agent token use. | [📂 `./079-caveman`](./079-caveman/README.md) |
+| `080` | [trycua/cua](https://github.com/trycua/cua) (★ 36.1k) | Open-source computer-use drivers, sandboxes, and evaluation benchmarks. | [📂 `./080-cua`](./080-cua/README.md) |
+| `084` | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (★ 41.3k) | Coding agent with IDE integration and configurable tools. | [📂 `./084-oh-my-pi`](./084-oh-my-pi/README.md) |
+| `086` | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) (★ 58.6k) | No-code RAG server that keeps answers synchronized with documents. | [📂 `./086-serviette`](./086-serviette/README.md) |
+| `087` | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) (★ 126.5k) | Multi-agent framework for finance research and market analysis. | [📂 `./087-tradingagents`](./087-tradingagents/README.md) |
+| `090` | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) (★ 41.3k) | Rust coding agent for terminal, web, desktop, and multi-agent teams. | [📂 `./090-codewhale`](./090-codewhale/README.md) |
+| `094` | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) (★ 53.6k) | Self-hosted LLM gateway for routing, access control, and usage tracking. | [📂 `./094-new-api`](./094-new-api/README.md) |
+| `095` | [Twigpine/openclaude](https://github.com/Twigpine/openclaude) (★ 34.8k) | Self-hosted coding agent configurable across models, tools, and execution environments. | [📂 `./095-openclaude`](./095-openclaude/README.md) |
+
+</details>
+
+<a id="category-developer-workflow-performance"></a>
+<details>
+<summary><strong>Developer Workflow & Performance</strong> — CLIs, frameworks, testing, terminals, and tools that make development faster (23 repos)</summary>
+
+| Episode | Repository | What It Does | Setup Folder |
+| :--- | :--- | :--- | :--- |
+| `001` | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 93.3k) | Fast Python package, environment, and project manager with universal lockfiles. | [📂 `./001-uv`](./001-uv/README.md) |
+| `006` | [morluto/rea](https://github.com/morluto/rea) (★ 501.9k) | Reverse-engineering toolkit for analyzing applications, behavior, and native binaries. | [📂 `./006-rea`](./006-rea/README.md) |
+| `007` | [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) (★ 41.1k) | Fast directory jumper that learns your most-used paths. | [📂 `./007-zoxide`](./007-zoxide/README.md) |
+| `012` | [nestjs/nest](https://github.com/nestjs/nest) (★ 77.2k) | TypeScript framework for building scalable Node.js APIs and backend services. | [📂 `./012-nest`](./012-nest/README.md) |
+| `016` | [microsoft/terminal](https://github.com/microsoft/terminal) (★ 105.7k) | Modern Windows terminal emulator and console host. | [📂 `./016-terminal`](./016-terminal/README.md) |
+| `021` | [microsoft/playwright](https://github.com/microsoft/playwright) (★ 102.7k) | Cross-browser end-to-end testing and browser automation framework. | [📂 `./021-playwright`](./021-playwright/README.md) |
+| `023` | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) (★ 191.3k) | Configurable Zsh framework with plugins, themes, and updates. | [📂 `./023-ohmyzsh`](./023-ohmyzsh/README.md) |
+| `024` | [googleworkspace/cli](https://github.com/googleworkspace/cli) (★ 32.8k) | Command-line client for managing Google Workspace APIs and resources. | [📂 `./024-cli`](./024-cli/README.md) |
+| `027` | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (★ 99k) | Self-hosted PDF editing, conversion, and document-processing toolkit. | [📂 `./027-stirling-pdf`](./027-stirling-pdf/README.md) |
+| `032` | [cypress-io/cypress](https://github.com/cypress-io/cypress) (★ 51.1k) | Browser testing framework for reliable end-to-end tests. | [📂 `./032-cypress`](./032-cypress/README.md) |
+| `033` | [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) (★ 29.5k) | Command-line benchmark tool for measuring program speed. | [📂 `./033-hyperfine`](./033-hyperfine/README.md) |
+| `041` | [libuv/libuv](https://github.com/libuv/libuv) (★ 27.4k) | Cross-platform asynchronous I/O library for high-performance networking. | [📂 `./041-libuv`](./041-libuv/README.md) |
+| `042` | [github/spec-kit](https://github.com/github/spec-kit) (★ 155.9k) | Toolkit for specification-driven development, planning, and implementation workflows. | [📂 `./042-spec-kit`](./042-spec-kit/README.md) |
+| `044` | [jestjs/jest](https://github.com/jestjs/jest) (★ 45.5k) | JavaScript testing framework with snapshots and mocking. | [📂 `./044-jest`](./044-jest/README.md) |
+| `050` | [usebruno/bruno](https://github.com/usebruno/bruno) (★ 48.9k) | Git-friendly API client for testing and exploring APIs. | [📂 `./050-bruno`](./050-bruno/README.md) |
+| `060` | [prisma/orm](https://github.com/prisma/orm) (★ 47.8k) | Type-safe ORM and database toolkit for TypeScript applications. | [📂 `./060-orm`](./060-orm/README.md) |
+| `066` | [Textualize/rich](https://github.com/Textualize/rich) (★ 58.1k) | Python library for rich terminal formatting and output. | [📂 `./066-rich`](./066-rich/README.md) |
+| `067` | [ratatui/ratatui](https://github.com/ratatui/ratatui) (★ 23.6k) | Rust library for building terminal user interfaces. | [📂 `./067-ratatui`](./067-ratatui/README.md) |
+| `075` | [chubin/cheat.sh](https://github.com/chubin/cheat.sh) (★ 41.9k) | Command-line cheat sheets for common tools and languages. | [📂 `./075-cheat.sh`](./075-cheat.sh/README.md) |
+| `083` | [junegunn/fzf](https://github.com/junegunn/fzf) (★ 84.9k) | Command-line fuzzy finder for files, history, and lists. | [📂 `./083-fzf`](./083-fzf/README.md) |
+| `091` | [asciinema/asciinema](https://github.com/asciinema/asciinema) (★ 18k) | Record, share, and replay terminal sessions in the browser. | [📂 `./091-asciinema`](./091-asciinema/README.md) |
+| `096` | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) (★ 40.5k) | Static analysis tool for shell scripts and portability errors. | [📂 `./096-shellcheck`](./096-shellcheck/README.md) |
+| `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Minimal Node.js test runner for fast test suites. | [📂 `./100-ava`](./100-ava/README.md) |
+
+</details>
+
+<a id="category-automation-apps-workflows"></a>
+<details>
+<summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (10 repos)</summary>
+
+| Episode | Repository | What It Does | Setup Folder |
+| :--- | :--- | :--- | :--- |
+| `004` | [n8n-io/n8n](https://github.com/n8n-io/n8n) (★ 214.3k) | Self-hosted workflow automation with integrations, AI nodes, and custom code. | [📂 `./004-n8n`](./004-n8n/README.md) |
+| `010` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (★ 89k) | Local AI job-search agent for finding roles and tailoring applications. | [📂 `./010-career-ops`](./010-career-ops/README.md) |
+| `022` | [apache/airflow](https://github.com/apache/airflow) (★ 48k) | Workflow orchestration platform for scheduling, authoring, and monitoring data pipelines. | [📂 `./022-airflow`](./022-airflow/README.md) |
+| `035` | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) (★ 41.4k) | Visual platform for building internal tools, dashboards, apps, and workflows. | [📂 `./035-tooljet`](./035-tooljet/README.md) |
+| `043` | [huginn/huginn](https://github.com/huginn/huginn) (★ 50.8k) | Self-hosted agents for monitoring, automation, and event-driven actions. | [📂 `./043-huginn`](./043-huginn/README.md) |
+| `051` | [medusajs/medusa](https://github.com/medusajs/medusa) (★ 37.7k) | Commerce platform for headless stores, services, and developer workflows. | [📂 `./051-medusa`](./051-medusa/README.md) |
+| `054` | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) (★ 32.7k) | Automates faceless video creation workflows for online content. | [📂 `./054-moneyprinterv2`](./054-moneyprinterv2/README.md) |
+| `072` | [streamlit/streamlit](https://github.com/streamlit/streamlit) (★ 46.8k) | Python framework for data apps and interactive dashboards. | [📂 `./072-streamlit`](./072-streamlit/README.md) |
+| `082` | [simstudioai/sim](https://github.com/simstudioai/sim) (★ 30.3k) | Visual platform for background AI agents and business workflows. | [📂 `./082-sim`](./082-sim/README.md) |
+| `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
+
+</details>
+
+<a id="category-data-search-knowledge"></a>
+<details>
+<summary><strong>Data, Search & Knowledge</strong> — Collection, conversion, databases, search, retrieval, and knowledge systems (14 repos)</summary>
+
+| Episode | Repository | What It Does | Setup Folder |
+| :--- | :--- | :--- | :--- |
+| `005` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★ 220.9k) | Extract dynamic websites into clean Markdown, JSON, and LLM-ready data. | [📂 `./005-firecrawl`](./005-firecrawl/README.md) |
+| `013` | [microsoft/markitdown](https://github.com/microsoft/markitdown) (★ 202.4k) | Converts office files and documents into clean Markdown. | [📂 `./013-markitdown`](./013-markitdown/README.md) |
+| `015` | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★ 216.1k) | Command-line downloader for video and audio from many sites. | [📂 `./015-yt-dlp`](./015-yt-dlp/README.md) |
+| `018` | [redis/redis](https://github.com/redis/redis) (★ 78k) | In-memory data platform for caching, real-time data, search, and vectors. | [📂 `./018-redis`](./018-redis/README.md) |
+| `028` | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) (★ 60.2k) | Fast search engine with hybrid and AI-powered search. | [📂 `./028-meilisearch`](./028-meilisearch/README.md) |
+| `034` | [usememos/memos](https://github.com/usememos/memos) (★ 65.1k) | Self-hosted private notes and personal knowledge timeline. | [📂 `./034-memos`](./034-memos/README.md) |
+| `049` | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) (★ 41.3k) | Document indexing system for vectorless, reasoning-based RAG. | [📂 `./049-pageindex`](./049-pageindex/README.md) |
+| `056` | [xerj-org/xerj](https://github.com/xerj-org/xerj) (★ 27.5k) | Rust search and MCP server for code, documents, logs, and agent memory. | [📂 `./056-xerj`](./056-xerj/README.md) |
+| `061` | [qdrant/qdrant](https://github.com/qdrant/qdrant) (★ 36.1k) | Vector database and search engine for AI applications. | [📂 `./061-qdrant`](./061-qdrant/README.md) |
+| `068` | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) (★ 36.6k) | Distributed storage system for files, objects, and large-scale data. | [📂 `./068-seaweedfs`](./068-seaweedfs/README.md) |
+| `073` | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) (★ 36.5k) | Self-hosted website change monitoring and alerting tool. | [📂 `./073-changedetection.io`](./073-changedetection.io/README.md) |
+| `077` | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) (★ 39.7k) | Engine for continuous ingestion, hybrid search, alerts, and monitoring. | [📂 `./077-quivr`](./077-quivr/README.md) |
+| `088` | [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) (★ 40.5k) | Browser-based database diagram editor and SQL generator. | [📂 `./088-drawdb`](./088-drawdb/README.md) |
+| `099` | [taosdata/TDengine](https://github.com/taosdata/TDengine) (★ 25.2k) | High-performance time-series database for industrial IoT data. | [📂 `./099-tdengine`](./099-tdengine/README.md) |
+
+</details>
+
+<a id="category-platform-infrastructure-security"></a>
+<details>
+<summary><strong>Platform, Infrastructure & Security</strong> — Hosting, networking, observability, deployment, and security operations (19 repos)</summary>
+
+| Episode | Repository | What It Does | Setup Folder |
+| :--- | :--- | :--- | :--- |
+| `008` | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (★ 127.7k) | Production container orchestration platform for deploying and managing distributed applications. | [📂 `./008-kubernetes`](./008-kubernetes/README.md) |
+| `014` | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) (★ 95.2k) | Real-time intelligence dashboard for geopolitics, markets, risks, and global events. | [📂 `./014-worldmonitor`](./014-worldmonitor/README.md) |
+| `019` | [usestrix/strix](https://github.com/usestrix/strix) (★ 80.8k) | AI-powered penetration tester for finding and fixing application vulnerabilities. | [📂 `./019-strix`](./019-strix/README.md) |
+| `025` | [traefik/traefik](https://github.com/traefik/traefik) (★ 66k) | Cloud-native reverse proxy and load balancer for containerized applications. | [📂 `./025-traefik`](./025-traefik/README.md) |
+| `026` | [Kong/kong](https://github.com/Kong/kong) (★ 44.5k) | API and AI gateway for routing, security, and observability. | [📂 `./026-kong`](./026-kong/README.md) |
+| `029` | [caddyserver/caddy](https://github.com/caddyserver/caddy) (★ 80.2k) | Web server with automatic HTTPS and modern protocol support. | [📂 `./029-caddy`](./029-caddy/README.md) |
+| `031` | [prometheus/prometheus](https://github.com/prometheus/prometheus) (★ 68.4k) | Monitoring system and time-series database for infrastructure metrics. | [📂 `./031-prometheus`](./031-prometheus/README.md) |
+| `036` | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) (★ 95.6k) | Self-hosted uptime monitoring, alerts, and public status dashboard. | [📂 `./036-uptime-kuma`](./036-uptime-kuma/README.md) |
+| `040` | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) (★ 54.7k) | AI web and API pentester that validates exploit paths. | [📂 `./040-shannon`](./040-shannon/README.md) |
+| `058` | [coollabsio/coolify](https://github.com/coollabsio/coolify) (★ 68.4k) | Self-hosted PaaS for deploying applications, databases, and services. | [📂 `./058-coolify`](./058-coolify/README.md) |
+| `062` | [bee-san/RustScan](https://github.com/bee-san/RustScan) (★ 21k) | Fast port scanner for network reconnaissance and host discovery. | [📂 `./062-rustscan`](./062-rustscan/README.md) |
+| `063` | [Unitech/pm2](https://github.com/Unitech/pm2) (★ 43.3k) | Node.js process manager with clustering and load balancing. | [📂 `./063-pm2`](./063-pm2/README.md) |
+| `078` | [derailed/k9s](https://github.com/derailed/k9s) (★ 35.2k) | Interactive terminal UI for managing Kubernetes clusters and workloads. | [📂 `./078-k9s`](./078-k9s/README.md) |
+| `081` | [lissy93/web-check](https://github.com/lissy93/web-check) (★ 35.8k) | All-in-one website analysis and OSINT toolkit for security checks. | [📂 `./081-web-check`](./081-web-check/README.md) |
+| `085` | [k3s-io/k3s](https://github.com/k3s-io/k3s) (★ 34.7k) | Lightweight Kubernetes distribution for edge and small environments. | [📂 `./085-k3s`](./085-k3s/README.md) |
+| `089` | [nginx/nginx](https://github.com/nginx/nginx) (★ 34.5k) | High-performance web server and reverse proxy for production traffic. | [📂 `./089-nginx`](./089-nginx/README.md) |
+| `092` | [harness/harness](https://github.com/harness/harness) (★ 39.1k) | Developer platform for source control, CI/CD, environments, and artifacts. | [📂 `./092-harness`](./092-harness/README.md) |
+| `093` | [Infisical/infisical](https://github.com/Infisical/infisical) (★ 34.2k) | Secrets management platform for applications, certificates, and AI agents. | [📂 `./093-infisical`](./093-infisical/README.md) |
+| `097` | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) (★ 33.8k) | Vulnerability scanner for infrastructure and applications using YAML templates. | [📂 `./097-nuclei`](./097-nuclei/README.md) |
+
+</details>
+
+<!-- MEOWREPOLAB_CATEGORIES_END -->
 
 ## 📚 Featured Repositories Index
 
 <!-- MEOWREPOLAB_TABLE_START -->
 | # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
-| `001` | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 93.3k) | Extremely fast Python package & project manager written in Rust by Astral (10–100x faster than pip with warm cache) | [📂 `./001-uv`](./001-uv/README.md) |
-| `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted ChatGPT-style web interface for Ollama, OpenAI APIs, and local AI models | [📂 `./002-open-webui`](./002-open-webui/README.md) |
-| `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual builder for production AI agents, RAG pipelines, and LLM workflows | [📂 `./003-dify`](./003-dify/README.md) |
-| `004` | [n8n-io/n8n](https://github.com/n8n-io/n8n) (★ 214.3k) | Fair-code AI workflow automation platform with 1,500+ integrations and custom code nodes | [📂 `./004-n8n`](./004-n8n/README.md) |
-| `005` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★ 220.9k) | Turn any dynamic website into clean LLM-ready Markdown, JSON, and MCP data | [📂 `./005-firecrawl`](./005-firecrawl/README.md) |
-| `006` | [morluto/rea](https://github.com/morluto/rea) (★ 501.9k) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | [📂 `./006-rea`](./006-rea/README.md) |
-| `007` | [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) (★ 41.1k) | A smarter cd command. Supports all major shells. | [📂 `./007-zoxide`](./007-zoxide/README.md) |
-| `008` | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (★ 127.7k) | Production-Grade Container Scheduling and Management | [📂 `./008-kubernetes`](./008-kubernetes/README.md) |
-| `009` | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (★ 188.5k) | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. | [📂 `./009-autogpt`](./009-autogpt/README.md) |
-| `010` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (★ 89k) | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs. | [📂 `./010-career-ops`](./010-career-ops/README.md) |
-| `011` | [ruvnet/RuView](https://github.com/ruvnet/RuView) (★ 107.6k) | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. | [📂 `./011-ruview`](./011-ruview/README.md) |
-| `012` | [nestjs/nest](https://github.com/nestjs/nest) (★ 77.2k) | A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 | [📂 `./012-nest`](./012-nest/README.md) |
-| `013` | [microsoft/markitdown](https://github.com/microsoft/markitdown) (★ 202.4k) | Python tool for converting files and office documents to Markdown. | [📂 `./013-markitdown`](./013-markitdown/README.md) |
-| `014` | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) (★ 95.2k) | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. | [📂 `./014-worldmonitor`](./014-worldmonitor/README.md) |
-| `015` | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★ 216.1k) | A feature-rich command-line audio/video downloader | [📂 `./015-yt-dlp`](./015-yt-dlp/README.md) |
-| `016` | [microsoft/terminal](https://github.com/microsoft/terminal) (★ 105.7k) | The new Windows Terminal and the original Windows console host, all in the same place! | [📂 `./016-terminal`](./016-terminal/README.md) |
-| `017` | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (★ 273.6k) | The agent that grows with you | [📂 `./017-hermes-agent`](./017-hermes-agent/README.md) |
-| `018` | [redis/redis](https://github.com/redis/redis) (★ 78k) | For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine. | [📂 `./018-redis`](./018-redis/README.md) |
-| `019` | [usestrix/strix](https://github.com/usestrix/strix) (★ 80.8k) | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. | [📂 `./019-strix`](./019-strix/README.md) |
-| `020` | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (★ 165.4k) | Stable Diffusion web UI | [📂 `./020-stable-diffusion-webui`](./020-stable-diffusion-webui/README.md) |
-| `021` | [microsoft/playwright](https://github.com/microsoft/playwright) (★ 102.7k) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | [📂 `./021-playwright`](./021-playwright/README.md) |
-| `022` | [apache/airflow](https://github.com/apache/airflow) (★ 48k) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | [📂 `./022-airflow`](./022-airflow/README.md) |
-| `023` | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) (★ 191.3k) | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | [📂 `./023-ohmyzsh`](./023-ohmyzsh/README.md) |
-| `024` | [googleworkspace/cli](https://github.com/googleworkspace/cli) (★ 32.8k) | Community CLI for Google Workspace APIs. | [📂 `./024-cli`](./024-cli/README.md) |
-| `025` | [traefik/traefik](https://github.com/traefik/traefik) (★ 66k) | The Cloud Native Application Proxy | [📂 `./025-traefik`](./025-traefik/README.md) |
-| `026` | [Kong/kong](https://github.com/Kong/kong) (★ 44.5k) | 🦍 The API and AI Gateway | [📂 `./026-kong`](./026-kong/README.md) |
-| `027` | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (★ 99k) | #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere | [📂 `./027-stirling-pdf`](./027-stirling-pdf/README.md) |
-| `028` | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) (★ 60.2k) | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. | [📂 `./028-meilisearch`](./028-meilisearch/README.md) |
-| `029` | [caddyserver/caddy](https://github.com/caddyserver/caddy) (★ 80.2k) | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS | [📂 `./029-caddy`](./029-caddy/README.md) |
-| `030` | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) (★ 157.3k) | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. | [📂 `./030-langflow`](./030-langflow/README.md) |
-| `031` | [prometheus/prometheus](https://github.com/prometheus/prometheus) (★ 68.4k) | The Prometheus monitoring system and time series database. | [📂 `./031-prometheus`](./031-prometheus/README.md) |
-| `032` | [cypress-io/cypress](https://github.com/cypress-io/cypress) (★ 51.1k) | Fast, easy and reliable testing for anything that runs in a browser. | [📂 `./032-cypress`](./032-cypress/README.md) |
-| `033` | [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) (★ 29.5k) | A command-line benchmarking tool | [📂 `./033-hyperfine`](./033-hyperfine/README.md) |
-| `034` | [usememos/memos](https://github.com/usememos/memos) (★ 65.1k) | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. | [📂 `./034-memos`](./034-memos/README.md) |
-| `035` | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) (★ 41.4k) | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀 | [📂 `./035-tooljet`](./035-tooljet/README.md) |
-| `036` | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) (★ 95.6k) | A fancy self-hosted monitoring tool | [📂 `./036-uptime-kuma`](./036-uptime-kuma/README.md) |
-| `037` | [ollama/ollama](https://github.com/ollama/ollama) (★ 190.4k) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | [📂 `./037-ollama`](./037-ollama/README.md) |
-| `038` | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) (★ 48.4k) | Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install. | [📂 `./038-cowagent`](./038-cowagent/README.md) |
-| `039` | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (★ 50.1k) | Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection. | [📂 `./039-codebase-memory-mcp`](./039-codebase-memory-mcp/README.md) |
-| `040` | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) (★ 54.7k) | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. | [📂 `./040-shannon`](./040-shannon/README.md) |
-| `041` | [libuv/libuv](https://github.com/libuv/libuv) (★ 27.4k) | Cross-platform asynchronous I/O | [📂 `./041-libuv`](./041-libuv/README.md) |
-| `042` | [github/spec-kit](https://github.com/github/spec-kit) (★ 155.9k) | 💫 Toolkit to help you get started with SDD or any other process! | [📂 `./042-spec-kit`](./042-spec-kit/README.md) |
-| `043` | [huginn/huginn](https://github.com/huginn/huginn) (★ 50.8k) | Create agents that monitor and act on your behalf. Your agents are standing by! | [📂 `./043-huginn`](./043-huginn/README.md) |
-| `044` | [jestjs/jest](https://github.com/jestjs/jest) (★ 45.5k) | Delightful JavaScript Testing. | [📂 `./044-jest`](./044-jest/README.md) |
-| `045` | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (★ 41.4k) | Teams-first Multi-agent orchestration for Claude Code | [📂 `./045-oh-my-claudecode`](./045-oh-my-claudecode/README.md) |
-| `046` | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★ 29.1k) | Computer use CLI for AI agents | [📂 `./046-agent-desktop`](./046-agent-desktop/README.md) |
-| `047` | [unslothai/unsloth](https://github.com/unslothai/unsloth) (★ 84.4k) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. | [📂 `./047-unsloth`](./047-unsloth/README.md) |
-| `048` | [huggingface/transformers](https://github.com/huggingface/transformers) (★ 169.9k) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. | [📂 `./048-transformers`](./048-transformers/README.md) |
-| `049` | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) (★ 41.3k) | 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG | [📂 `./049-pageindex`](./049-pageindex/README.md) |
-| `050` | [usebruno/bruno](https://github.com/usebruno/bruno) (★ 48.9k) | Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia) | [📂 `./050-bruno`](./050-bruno/README.md) |
-| `051` | [medusajs/medusa](https://github.com/medusajs/medusa) (★ 37.7k) | The world's most flexible commerce platform for agents and developers | [📂 `./051-medusa`](./051-medusa/README.md) |
-| `052` | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) (★ 151.6k) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | [📂 `./052-comfyui`](./052-comfyui/README.md) |
-| `053` | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) (★ 28.5k) | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic. | [📂 `./053-promptfoo`](./053-promptfoo/README.md) |
-| `054` | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) (★ 32.7k) | Automate the process of making money online. | [📂 `./054-moneyprinterv2`](./054-moneyprinterv2/README.md) |
-| `055` | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) (★ 110k) | An open-source AI agent that brings the power of Gemini directly into your terminal. | [📂 `./055-gemini-cli`](./055-gemini-cli/README.md) |
-| `056` | [xerj-org/xerj](https://github.com/xerj-org/xerj) (★ 27.5k) | AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora. | [📂 `./056-xerj`](./056-xerj/README.md) |
-| `057` | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) (★ 44.2k) | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. | [📂 `./057-artex`](./057-artex/README.md) |
-| `058` | [coollabsio/coolify](https://github.com/coollabsio/coolify) (★ 68.4k) | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers. | [📂 `./058-coolify`](./058-coolify/README.md) |
-| `059` | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (★ 161.8k) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | [📂 `./059-graphify`](./059-graphify/README.md) |
-| `060` | [prisma/orm](https://github.com/prisma/orm) (★ 47.8k) | The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute. | [📂 `./060-orm`](./060-orm/README.md) |
-| `061` | [qdrant/qdrant](https://github.com/qdrant/qdrant) (★ 36.1k) | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ | [📂 `./061-qdrant`](./061-qdrant/README.md) |
-| `062` | [bee-san/RustScan](https://github.com/bee-san/RustScan) (★ 21k) | 🤖 The Modern Port Scanner 🤖 | [📂 `./062-rustscan`](./062-rustscan/README.md) |
-| `063` | [Unitech/pm2](https://github.com/Unitech/pm2) (★ 43.3k) | Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer. | [📂 `./063-pm2`](./063-pm2/README.md) |
-| `064` | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) (★ 31.2k) | An autonomous agent that conducts deep research on any data using any LLM providers | [📂 `./064-gpt-researcher`](./064-gpt-researcher/README.md) |
-| `065` | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) (★ 95.7k) | 🙌 OpenHands: AI-Driven Development | [📂 `./065-openhands`](./065-openhands/README.md) |
-| `066` | [Textualize/rich](https://github.com/Textualize/rich) (★ 58.1k) | Rich is a Python library for rich text and beautiful formatting in the terminal. | [📂 `./066-rich`](./066-rich/README.md) |
-| `067` | [ratatui/ratatui](https://github.com/ratatui/ratatui) (★ 23.6k) | A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs | [📂 `./067-ratatui`](./067-ratatui/README.md) |
-| `068` | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) (★ 36.6k) | SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling. | [📂 `./068-seaweedfs`](./068-seaweedfs/README.md) |
-| `069` | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (★ 150.9k) | The agent engineering platform. | [📂 `./069-langchain`](./069-langchain/README.md) |
-| `070` | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) (★ 38.4k) | Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. | [📂 `./070-qwenpaw`](./070-qwenpaw/README.md) |
-| `071` | [topoteretes/cognee](https://github.com/topoteretes/cognee) (★ 34k) | Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free | [📂 `./071-cognee`](./071-cognee/README.md) |
-| `072` | [streamlit/streamlit](https://github.com/streamlit/streamlit) (★ 46.8k) | Streamlit — The agent-native framework for data apps and dashboards. | [📂 `./072-streamlit`](./072-streamlit/README.md) |
-| `073` | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) (★ 36.5k) | Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan! | [📂 `./073-changedetection.io`](./073-changedetection.io/README.md) |
-| `074` | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) (★ 90.1k) | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies | [📂 `./074-rtk`](./074-rtk/README.md) |
-| `075` | [chubin/cheat.sh](https://github.com/chubin/cheat.sh) (★ 41.9k) | the only cheat sheet you need | [📂 `./075-cheat.sh`](./075-cheat.sh/README.md) |
-| `076` | [1jehuang/jcode](https://github.com/1jehuang/jcode) (★ 22.7k) | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows | [📂 `./076-jcode`](./076-jcode/README.md) |
-| `077` | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) (★ 39.7k) | An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules. | [📂 `./077-quivr`](./077-quivr/README.md) |
-| `078` | [derailed/k9s](https://github.com/derailed/k9s) (★ 35.2k) | 🐶 Kubernetes CLI To Manage Your Clusters In Style! | [📂 `./078-k9s`](./078-k9s/README.md) |
-| `079` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (★ 127.1k) | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. | [📂 `./079-caveman`](./079-caveman/README.md) |
-| `080` | [trycua/cua](https://github.com/trycua/cua) (★ 36.1k) | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. | [📂 `./080-cua`](./080-cua/README.md) |
-| `081` | [lissy93/web-check](https://github.com/lissy93/web-check) (★ 35.8k) | 🕵️‍♂️ All-in-one OSINT tool for analysing any website | [📂 `./081-web-check`](./081-web-check/README.md) |
-| `082` | [simstudioai/sim](https://github.com/simstudioai/sim) (★ 30.3k) | Translate company workflows into background agents. 280+ integrations, durable execution, and observability. | [📂 `./082-sim`](./082-sim/README.md) |
-| `083` | [junegunn/fzf](https://github.com/junegunn/fzf) (★ 84.9k) | :cherry_blossom: A command-line fuzzy finder | [📂 `./083-fzf`](./083-fzf/README.md) |
-| `084` | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (★ 41.3k) | ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. | [📂 `./084-oh-my-pi`](./084-oh-my-pi/README.md) |
-| `085` | [k3s-io/k3s](https://github.com/k3s-io/k3s) (★ 34.7k) | Lightweight Kubernetes | [📂 `./085-k3s`](./085-k3s/README.md) |
-| `086` | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) (★ 58.6k) | A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway. | [📂 `./086-serviette`](./086-serviette/README.md) |
-| `087` | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) (★ 126.5k) | TradingAgents: Towards Agentic Finance Research | [📂 `./087-tradingagents`](./087-tradingagents/README.md) |
-| `088` | [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) (★ 40.5k) | Free, simple, and intuitive online database diagram editor and SQL generator. | [📂 `./088-drawdb`](./088-drawdb/README.md) |
-| `089` | [nginx/nginx](https://github.com/nginx/nginx) (★ 34.5k) | The official NGINX Open Source repository. | [📂 `./089-nginx`](./089-nginx/README.md) |
-| `090` | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) (★ 41.3k) | Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. | [📂 `./090-codewhale`](./090-codewhale/README.md) |
-| `091` | [asciinema/asciinema](https://github.com/asciinema/asciinema) (★ 18k) | Terminal session recorder, streamer and player 📹 | [📂 `./091-asciinema`](./091-asciinema/README.md) |
-| `092` | [harness/harness](https://github.com/harness/harness) (★ 39.1k) | Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries. | [📂 `./092-harness`](./092-harness/README.md) |
-| `093` | [Infisical/infisical](https://github.com/Infisical/infisical) (★ 34.2k) | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | [📂 `./093-infisical`](./093-infisical/README.md) |
-| `094` | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) (★ 53.6k) | Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting. | [📂 `./094-new-api`](./094-new-api/README.md) |
-| `095` | [Twigpine/openclaude](https://github.com/Twigpine/openclaude) (★ 34.8k) | runs anywhere. uses anything | [📂 `./095-openclaude`](./095-openclaude/README.md) |
-| `096` | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) (★ 40.5k) | ShellCheck, a static analysis tool for shell scripts | [📂 `./096-shellcheck`](./096-shellcheck/README.md) |
-| `097` | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) (★ 33.8k) | Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations. | [📂 `./097-nuclei`](./097-nuclei/README.md) |
-| `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt | [📂 `./098-wechaty`](./098-wechaty/README.md) |
-| `099` | [taosdata/TDengine](https://github.com/taosdata/TDengine) (★ 25.2k) | High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios | [📂 `./099-tdengine`](./099-tdengine/README.md) |
-| `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Node.js test runner that lets you develop with confidence 🚀 | [📂 `./100-ava`](./100-ava/README.md) |
+| `001` | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 93.3k) | Fast Python package, environment, and project manager with universal lockfiles. | [📂 `./001-uv`](./001-uv/README.md) |
+| `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted chat interface for Ollama, local models, and compatible APIs. | [📂 `./002-open-webui`](./002-open-webui/README.md) |
+| `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual platform for AI apps, RAG pipelines, and workflow APIs. | [📂 `./003-dify`](./003-dify/README.md) |
+| `004` | [n8n-io/n8n](https://github.com/n8n-io/n8n) (★ 214.3k) | Self-hosted workflow automation with integrations, AI nodes, and custom code. | [📂 `./004-n8n`](./004-n8n/README.md) |
+| `005` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★ 220.9k) | Extract dynamic websites into clean Markdown, JSON, and LLM-ready data. | [📂 `./005-firecrawl`](./005-firecrawl/README.md) |
+| `006` | [morluto/rea](https://github.com/morluto/rea) (★ 501.9k) | Reverse-engineering toolkit for analyzing applications, behavior, and native binaries. | [📂 `./006-rea`](./006-rea/README.md) |
+| `007` | [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) (★ 41.1k) | Fast directory jumper that learns your most-used paths. | [📂 `./007-zoxide`](./007-zoxide/README.md) |
+| `008` | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (★ 127.7k) | Production container orchestration platform for deploying and managing distributed applications. | [📂 `./008-kubernetes`](./008-kubernetes/README.md) |
+| `009` | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (★ 188.5k) | AI agent platform for research, content, sales, and operations workflows. | [📂 `./009-autogpt`](./009-autogpt/README.md) |
+| `010` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (★ 89k) | Local AI job-search agent for finding roles and tailoring applications. | [📂 `./010-career-ops`](./010-career-ops/README.md) |
+| `011` | [ruvnet/RuView](https://github.com/ruvnet/RuView) (★ 107.6k) | WiFi-based spatial sensing for presence detection and vital-sign monitoring. | [📂 `./011-ruview`](./011-ruview/README.md) |
+| `012` | [nestjs/nest](https://github.com/nestjs/nest) (★ 77.2k) | TypeScript framework for building scalable Node.js APIs and backend services. | [📂 `./012-nest`](./012-nest/README.md) |
+| `013` | [microsoft/markitdown](https://github.com/microsoft/markitdown) (★ 202.4k) | Converts office files and documents into clean Markdown. | [📂 `./013-markitdown`](./013-markitdown/README.md) |
+| `014` | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) (★ 95.2k) | Real-time intelligence dashboard for geopolitics, markets, risks, and global events. | [📂 `./014-worldmonitor`](./014-worldmonitor/README.md) |
+| `015` | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★ 216.1k) | Command-line downloader for video and audio from many sites. | [📂 `./015-yt-dlp`](./015-yt-dlp/README.md) |
+| `016` | [microsoft/terminal](https://github.com/microsoft/terminal) (★ 105.7k) | Modern Windows terminal emulator and console host. | [📂 `./016-terminal`](./016-terminal/README.md) |
+| `017` | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (★ 273.6k) | Tool-using AI agent with memory designed to improve through long-running work. | [📂 `./017-hermes-agent`](./017-hermes-agent/README.md) |
+| `018` | [redis/redis](https://github.com/redis/redis) (★ 78k) | In-memory data platform for caching, real-time data, search, and vectors. | [📂 `./018-redis`](./018-redis/README.md) |
+| `019` | [usestrix/strix](https://github.com/usestrix/strix) (★ 80.8k) | AI-powered penetration tester for finding and fixing application vulnerabilities. | [📂 `./019-strix`](./019-strix/README.md) |
+| `020` | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (★ 165.4k) | Browser UI for running Stable Diffusion image generation locally. | [📂 `./020-stable-diffusion-webui`](./020-stable-diffusion-webui/README.md) |
+| `021` | [microsoft/playwright](https://github.com/microsoft/playwright) (★ 102.7k) | Cross-browser end-to-end testing and browser automation framework. | [📂 `./021-playwright`](./021-playwright/README.md) |
+| `022` | [apache/airflow](https://github.com/apache/airflow) (★ 48k) | Workflow orchestration platform for scheduling, authoring, and monitoring data pipelines. | [📂 `./022-airflow`](./022-airflow/README.md) |
+| `023` | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) (★ 191.3k) | Configurable Zsh framework with plugins, themes, and updates. | [📂 `./023-ohmyzsh`](./023-ohmyzsh/README.md) |
+| `024` | [googleworkspace/cli](https://github.com/googleworkspace/cli) (★ 32.8k) | Command-line client for managing Google Workspace APIs and resources. | [📂 `./024-cli`](./024-cli/README.md) |
+| `025` | [traefik/traefik](https://github.com/traefik/traefik) (★ 66k) | Cloud-native reverse proxy and load balancer for containerized applications. | [📂 `./025-traefik`](./025-traefik/README.md) |
+| `026` | [Kong/kong](https://github.com/Kong/kong) (★ 44.5k) | API and AI gateway for routing, security, and observability. | [📂 `./026-kong`](./026-kong/README.md) |
+| `027` | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (★ 99k) | Self-hosted PDF editing, conversion, and document-processing toolkit. | [📂 `./027-stirling-pdf`](./027-stirling-pdf/README.md) |
+| `028` | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) (★ 60.2k) | Fast search engine with hybrid and AI-powered search. | [📂 `./028-meilisearch`](./028-meilisearch/README.md) |
+| `029` | [caddyserver/caddy](https://github.com/caddyserver/caddy) (★ 80.2k) | Web server with automatic HTTPS and modern protocol support. | [📂 `./029-caddy`](./029-caddy/README.md) |
+| `030` | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) (★ 157.3k) | Visual builder for AI agents, RAG pipelines, and deployments. | [📂 `./030-langflow`](./030-langflow/README.md) |
+| `031` | [prometheus/prometheus](https://github.com/prometheus/prometheus) (★ 68.4k) | Monitoring system and time-series database for infrastructure metrics. | [📂 `./031-prometheus`](./031-prometheus/README.md) |
+| `032` | [cypress-io/cypress](https://github.com/cypress-io/cypress) (★ 51.1k) | Browser testing framework for reliable end-to-end tests. | [📂 `./032-cypress`](./032-cypress/README.md) |
+| `033` | [sharkdp/hyperfine](https://github.com/sharkdp/hyperfine) (★ 29.5k) | Command-line benchmark tool for measuring program speed. | [📂 `./033-hyperfine`](./033-hyperfine/README.md) |
+| `034` | [usememos/memos](https://github.com/usememos/memos) (★ 65.1k) | Self-hosted private notes and personal knowledge timeline. | [📂 `./034-memos`](./034-memos/README.md) |
+| `035` | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) (★ 41.4k) | Visual platform for building internal tools, dashboards, apps, and workflows. | [📂 `./035-tooljet`](./035-tooljet/README.md) |
+| `036` | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) (★ 95.6k) | Self-hosted uptime monitoring, alerts, and public status dashboard. | [📂 `./036-uptime-kuma`](./036-uptime-kuma/README.md) |
+| `037` | [ollama/ollama](https://github.com/ollama/ollama) (★ 190.4k) | Run and manage local language models on your machine. | [📂 `./037-ollama`](./037-ollama/README.md) |
+| `038` | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) (★ 48.4k) | Self-hosted personal AI assistant and multi-agent task harness. | [📂 `./038-cowagent`](./038-cowagent/README.md) |
+| `039` | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (★ 50.1k) | Persistent code intelligence graph for AI agents and developers. | [📂 `./039-codebase-memory-mcp`](./039-codebase-memory-mcp/README.md) |
+| `040` | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) (★ 54.7k) | AI web and API pentester that validates exploit paths. | [📂 `./040-shannon`](./040-shannon/README.md) |
+| `041` | [libuv/libuv](https://github.com/libuv/libuv) (★ 27.4k) | Cross-platform asynchronous I/O library for high-performance networking. | [📂 `./041-libuv`](./041-libuv/README.md) |
+| `042` | [github/spec-kit](https://github.com/github/spec-kit) (★ 155.9k) | Toolkit for specification-driven development, planning, and implementation workflows. | [📂 `./042-spec-kit`](./042-spec-kit/README.md) |
+| `043` | [huginn/huginn](https://github.com/huginn/huginn) (★ 50.8k) | Self-hosted agents for monitoring, automation, and event-driven actions. | [📂 `./043-huginn`](./043-huginn/README.md) |
+| `044` | [jestjs/jest](https://github.com/jestjs/jest) (★ 45.5k) | JavaScript testing framework with snapshots and mocking. | [📂 `./044-jest`](./044-jest/README.md) |
+| `045` | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (★ 41.4k) | Multi-agent orchestration toolkit for Claude Code teams. | [📂 `./045-oh-my-claudecode`](./045-oh-my-claudecode/README.md) |
+| `046` | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★ 29.1k) | Computer-use command-line interface for AI agents across desktop workflows. | [📂 `./046-agent-desktop`](./046-agent-desktop/README.md) |
+| `047` | [unslothai/unsloth](https://github.com/unslothai/unsloth) (★ 84.4k) | Faster local training and inference for LLMs and diffusion models. | [📂 `./047-unsloth`](./047-unsloth/README.md) |
+| `048` | [huggingface/transformers](https://github.com/huggingface/transformers) (★ 169.9k) | Machine-learning library for transformer models across text, vision, audio, and multimodal tasks. | [📂 `./048-transformers`](./048-transformers/README.md) |
+| `049` | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) (★ 41.3k) | Document indexing system for vectorless, reasoning-based RAG. | [📂 `./049-pageindex`](./049-pageindex/README.md) |
+| `050` | [usebruno/bruno](https://github.com/usebruno/bruno) (★ 48.9k) | Git-friendly API client for testing and exploring APIs. | [📂 `./050-bruno`](./050-bruno/README.md) |
+| `051` | [medusajs/medusa](https://github.com/medusajs/medusa) (★ 37.7k) | Commerce platform for headless stores, services, and developer workflows. | [📂 `./051-medusa`](./051-medusa/README.md) |
+| `052` | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) (★ 151.6k) | Node-based interface for building Stable Diffusion workflows locally. | [📂 `./052-comfyui`](./052-comfyui/README.md) |
+| `053` | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) (★ 28.5k) | Test, red-team, and evaluate prompts, agents, and RAG systems. | [📂 `./053-promptfoo`](./053-promptfoo/README.md) |
+| `054` | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) (★ 32.7k) | Automates faceless video creation workflows for online content. | [📂 `./054-moneyprinterv2`](./054-moneyprinterv2/README.md) |
+| `055` | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) (★ 110k) | Terminal-based Gemini AI agent for developer workflows. | [📂 `./055-gemini-cli`](./055-gemini-cli/README.md) |
+| `056` | [xerj-org/xerj](https://github.com/xerj-org/xerj) (★ 27.5k) | Rust search and MCP server for code, documents, logs, and agent memory. | [📂 `./056-xerj`](./056-xerj/README.md) |
+| `057` | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) (★ 44.2k) | Self-hosted AI penetration testing system with evidence-backed findings. | [📂 `./057-artex`](./057-artex/README.md) |
+| `058` | [coollabsio/coolify](https://github.com/coollabsio/coolify) (★ 68.4k) | Self-hosted PaaS for deploying applications, databases, and services. | [📂 `./058-coolify`](./058-coolify/README.md) |
+| `059` | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (★ 161.8k) | Builds queryable knowledge graphs from codebases, docs, schemas, and PDFs. | [📂 `./059-graphify`](./059-graphify/README.md) |
+| `060` | [prisma/orm](https://github.com/prisma/orm) (★ 47.8k) | Type-safe ORM and database toolkit for TypeScript applications. | [📂 `./060-orm`](./060-orm/README.md) |
+| `061` | [qdrant/qdrant](https://github.com/qdrant/qdrant) (★ 36.1k) | Vector database and search engine for AI applications. | [📂 `./061-qdrant`](./061-qdrant/README.md) |
+| `062` | [bee-san/RustScan](https://github.com/bee-san/RustScan) (★ 21k) | Fast port scanner for network reconnaissance and host discovery. | [📂 `./062-rustscan`](./062-rustscan/README.md) |
+| `063` | [Unitech/pm2](https://github.com/Unitech/pm2) (★ 43.3k) | Node.js process manager with clustering and load balancing. | [📂 `./063-pm2`](./063-pm2/README.md) |
+| `064` | [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) (★ 31.2k) | Autonomous research agent that gathers and synthesizes web information. | [📂 `./064-gpt-researcher`](./064-gpt-researcher/README.md) |
+| `065` | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) (★ 95.7k) | AI development platform for autonomous coding agents. | [📂 `./065-openhands`](./065-openhands/README.md) |
+| `066` | [Textualize/rich](https://github.com/Textualize/rich) (★ 58.1k) | Python library for rich terminal formatting and output. | [📂 `./066-rich`](./066-rich/README.md) |
+| `067` | [ratatui/ratatui](https://github.com/ratatui/ratatui) (★ 23.6k) | Rust library for building terminal user interfaces. | [📂 `./067-ratatui`](./067-ratatui/README.md) |
+| `068` | [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) (★ 36.6k) | Distributed storage system for files, objects, and large-scale data. | [📂 `./068-seaweedfs`](./068-seaweedfs/README.md) |
+| `069` | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) (★ 150.9k) | Framework for building applications with LLMs and agents. | [📂 `./069-langchain`](./069-langchain/README.md) |
+| `070` | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) (★ 38.4k) | Personal AI assistant supporting multiple chat channels. | [📂 `./070-qwenpaw`](./070-qwenpaw/README.md) |
+| `071` | [topoteretes/cognee](https://github.com/topoteretes/cognee) (★ 34k) | Agent memory SDK for persistent knowledge and retrieval. | [📂 `./071-cognee`](./071-cognee/README.md) |
+| `072` | [streamlit/streamlit](https://github.com/streamlit/streamlit) (★ 46.8k) | Python framework for data apps and interactive dashboards. | [📂 `./072-streamlit`](./072-streamlit/README.md) |
+| `073` | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) (★ 36.5k) | Self-hosted website change monitoring and alerting tool. | [📂 `./073-changedetection.io`](./073-changedetection.io/README.md) |
+| `074` | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) (★ 90.1k) | CLI proxy that reduces LLM token use in developer commands. | [📂 `./074-rtk`](./074-rtk/README.md) |
+| `075` | [chubin/cheat.sh](https://github.com/chubin/cheat.sh) (★ 41.9k) | Command-line cheat sheets for common tools and languages. | [📂 `./075-cheat.sh`](./075-cheat.sh/README.md) |
+| `076` | [1jehuang/jcode](https://github.com/1jehuang/jcode) (★ 22.7k) | Rust coding-agent harness for high-throughput multi-agent workflows. | [📂 `./076-jcode`](./076-jcode/README.md) |
+| `077` | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) (★ 39.7k) | Engine for continuous ingestion, hybrid search, alerts, and monitoring. | [📂 `./077-quivr`](./077-quivr/README.md) |
+| `078` | [derailed/k9s](https://github.com/derailed/k9s) (★ 35.2k) | Interactive terminal UI for managing Kubernetes clusters and workloads. | [📂 `./078-k9s`](./078-k9s/README.md) |
+| `079` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (★ 127.1k) | Local proxy and skill for reducing coding-agent token use. | [📂 `./079-caveman`](./079-caveman/README.md) |
+| `080` | [trycua/cua](https://github.com/trycua/cua) (★ 36.1k) | Open-source computer-use drivers, sandboxes, and evaluation benchmarks. | [📂 `./080-cua`](./080-cua/README.md) |
+| `081` | [lissy93/web-check](https://github.com/lissy93/web-check) (★ 35.8k) | All-in-one website analysis and OSINT toolkit for security checks. | [📂 `./081-web-check`](./081-web-check/README.md) |
+| `082` | [simstudioai/sim](https://github.com/simstudioai/sim) (★ 30.3k) | Visual platform for background AI agents and business workflows. | [📂 `./082-sim`](./082-sim/README.md) |
+| `083` | [junegunn/fzf](https://github.com/junegunn/fzf) (★ 84.9k) | Command-line fuzzy finder for files, history, and lists. | [📂 `./083-fzf`](./083-fzf/README.md) |
+| `084` | [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) (★ 41.3k) | Coding agent with IDE integration and configurable tools. | [📂 `./084-oh-my-pi`](./084-oh-my-pi/README.md) |
+| `085` | [k3s-io/k3s](https://github.com/k3s-io/k3s) (★ 34.7k) | Lightweight Kubernetes distribution for edge and small environments. | [📂 `./085-k3s`](./085-k3s/README.md) |
+| `086` | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) (★ 58.6k) | No-code RAG server that keeps answers synchronized with documents. | [📂 `./086-serviette`](./086-serviette/README.md) |
+| `087` | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) (★ 126.5k) | Multi-agent framework for finance research and market analysis. | [📂 `./087-tradingagents`](./087-tradingagents/README.md) |
+| `088` | [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) (★ 40.5k) | Browser-based database diagram editor and SQL generator. | [📂 `./088-drawdb`](./088-drawdb/README.md) |
+| `089` | [nginx/nginx](https://github.com/nginx/nginx) (★ 34.5k) | High-performance web server and reverse proxy for production traffic. | [📂 `./089-nginx`](./089-nginx/README.md) |
+| `090` | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) (★ 41.3k) | Rust coding agent for terminal, web, desktop, and multi-agent teams. | [📂 `./090-codewhale`](./090-codewhale/README.md) |
+| `091` | [asciinema/asciinema](https://github.com/asciinema/asciinema) (★ 18k) | Record, share, and replay terminal sessions in the browser. | [📂 `./091-asciinema`](./091-asciinema/README.md) |
+| `092` | [harness/harness](https://github.com/harness/harness) (★ 39.1k) | Developer platform for source control, CI/CD, environments, and artifacts. | [📂 `./092-harness`](./092-harness/README.md) |
+| `093` | [Infisical/infisical](https://github.com/Infisical/infisical) (★ 34.2k) | Secrets management platform for applications, certificates, and AI agents. | [📂 `./093-infisical`](./093-infisical/README.md) |
+| `094` | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) (★ 53.6k) | Self-hosted LLM gateway for routing, access control, and usage tracking. | [📂 `./094-new-api`](./094-new-api/README.md) |
+| `095` | [Twigpine/openclaude](https://github.com/Twigpine/openclaude) (★ 34.8k) | Self-hosted coding agent configurable across models, tools, and execution environments. | [📂 `./095-openclaude`](./095-openclaude/README.md) |
+| `096` | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) (★ 40.5k) | Static analysis tool for shell scripts and portability errors. | [📂 `./096-shellcheck`](./096-shellcheck/README.md) |
+| `097` | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) (★ 33.8k) | Vulnerability scanner for infrastructure and applications using YAML templates. | [📂 `./097-nuclei`](./097-nuclei/README.md) |
+| `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
+| `099` | [taosdata/TDengine](https://github.com/taosdata/TDengine) (★ 25.2k) | High-performance time-series database for industrial IoT data. | [📂 `./099-tdengine`](./099-tdengine/README.md) |
+| `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Minimal Node.js test runner for fast test suites. | [📂 `./100-ava`](./100-ava/README.md) |
 <!-- MEOWREPOLAB_TABLE_END -->
 
+<!-- MEOWREPOLAB_FOOTER_START -->
 ---
+
+## Suggest a Repository
+
+Found a developer tool worth featuring? [Open an issue with the repository link](https://github.com/MeowRepoLab/awesome-repo/issues/new?title=Repository%20suggestion).
+
+If a guide helped, a star or a note about what to improve is always welcome. Thanks for visiting MeowRepoLab.
+<!-- MEOWREPOLAB_FOOTER_END -->
