@@ -4,7 +4,7 @@ Practical setup guides, verified install commands, and honest trade-offs for hig
 
 ### 🔍 Find a Repository From YouTube
 
-Match the episode number or repository name mentioned on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**, then open its setup folder below. A guide only gains a video link after that video is published.
+ **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**
 
 ## 🧭 Browse by Topic
 
@@ -16,6 +16,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <summary><strong>AI, Models & Agents</strong> — Models, local inference, AI agents, agent tooling, and LLM-specific efficiency (34 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
+| Episode | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted chat interface for Ollama, local models, and compatible APIs. | [📂 `./002-open-webui`](./002-open-webui/README.md) |
 | `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual platform for AI apps, RAG pipelines, and workflow APIs. | [📂 `./003-dify`](./003-dify/README.md) |

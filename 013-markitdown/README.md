@@ -1,8 +1,8 @@
 # 013 — microsoft/markitdown
 
-> **★ 202,357 stars** · `Python` · `MIT` · Official Repo: [microsoft/markitdown](https://github.com/microsoft/markitdown)
+> **★ 202,420 stars** · `Python` · `MIT` · Official Repo: [microsoft/markitdown](https://github.com/microsoft/markitdown)
 
-Python tool for converting files and office documents to Markdown.
+Lightweight Python utility converting PDFs, Office files, HTML, and URLs into LLM-ready Markdown
 
 <!-- MEOWREPOLAB_REQUIREMENTS_START -->
 ## ✅ Best For
@@ -18,20 +18,19 @@ Converts office files and documents into clean Markdown
 ## ⚡ Quick Install Commands
 
 ```bash
-python -m venv .venv
-uv venv --python=3.12 .venv
-conda create -n markitdown python=3.12
-conda activate markitdown
+pip install "markitdown[pdf, docx, pptx]"
+markitdown report.pdf -o report.md
 ```
 
-**Command & Flag Notes:**
-- Check the official installation docs at https://github.com/microsoft/markitdown for platform-specific options
+**Flag & Command Breakdown:**
+- `[all] / extras` — Install only converters you need
+- `--use-plugins` — Enables 3rd-party & OCR plugins
 
 ## ✅ Key Highlights
 
-- Core focus areas: `autogen, autogen-extension, langchain, markdown, microsoft-office`
-- Primary stack: `Python` · License: `MIT` (verify license terms before commercial/team adoption)
-- Source & issue tracker: https://github.com/microsoft/markitdown
+- Preserves headings, tables & links for LLM context
+- Modular extras keep virtual environments lightweight
+- Caveat: Best for LLM ingestion, not print-fidelity layout
 
 ---
 Curated by **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)** ([GitHub](https://github.com/MeowRepoLab)) · Original project by [microsoft/markitdown](https://github.com/microsoft/markitdown)

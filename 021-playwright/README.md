@@ -1,8 +1,8 @@
 # 021 — microsoft/playwright
 
-> **★ 102,693 stars** · `TypeScript` · `Apache-2.0` · Official Repo: [microsoft/playwright](https://github.com/microsoft/playwright)
+> **★ 102,734 stars** · `TypeScript` · `Apache-2.0` · Official Repo: [microsoft/playwright](https://github.com/microsoft/playwright)
 
-Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+Cross-browser automation, testing, CLI, and MCP server for Chromium, Firefox, and WebKit
 
 <!-- MEOWREPOLAB_REQUIREMENTS_START -->
 ## ✅ Best For
@@ -19,18 +19,18 @@ Cross-browser end-to-end testing and browser automation framework
 
 ```bash
 npm init playwright@latest
-npm i -D @playwright/test
-npx playwright install
+npm i -g @playwright/cli@latest && npx @playwright/mcp@latest
 ```
 
-**Command & Flag Notes:**
-- `npx` — Runs or scaffolds the Node.js CLI without manual global cloning
+**Flag & Command Breakdown:**
+- `Auto-Wait` — Waits for actionable DOM without sleep()
+- `Trace Viewer` — Captures DOM, network & video on failure
 
 ## ✅ Key Highlights
 
-- Core focus areas: `automation, chrome, chromium, e2e-testing, electron`
-- Primary stack: `TypeScript` · License: `Apache-2.0` (verify license terms before commercial/team adoption)
-- Official documentation & releases: https://playwright.dev
+- Drives Chromium, Firefox & WebKit on Win, Mac & Linux
+- Token-efficient Playwright CLI + Playwright MCP for agents
+- Caveat: Browser binary downloads need extra disk space & RAM
 
 ---
 Curated by **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)** ([GitHub](https://github.com/MeowRepoLab)) · Original project by [microsoft/playwright](https://github.com/microsoft/playwright)

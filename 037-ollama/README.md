@@ -1,8 +1,8 @@
 # 037 — ollama/ollama
 
-> **★ 190,406 stars** · `Go` · `MIT` · Official Repo: [ollama/ollama](https://github.com/ollama/ollama)
+> **★ 190,457 stars** · `Go` · `MIT` · Official Repo: [ollama/ollama](https://github.com/ollama/ollama)
 
-Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Run open-weight LLMs like Gemma 4, DeepSeek, Qwen, and Llama locally or via REST API
 
 <!-- MEOWREPOLAB_REQUIREMENTS_START -->
 ## ✅ Best For
@@ -19,18 +19,18 @@ Run and manage local language models on your machine
 
 ```bash
 curl -fsSL https://ollama.com/install.sh | sh
-irm https://ollama.com/install.ps1 | iex
-pip install ollama
+ollama run gemma4 && ollama launch claude
 ```
 
-**Command & Flag Notes:**
-- `curl ... | sh` — Official standalone installer script (inspect script before piping)
+**Flag & Command Breakdown:**
+- `Port 11434` — Local REST API + Python & JS SDKs
+- `ollama launch` — Connects Claude Code, Codex & OpenCode
 
 ## ✅ Key Highlights
 
-- Core focus areas: `deepseek, gemma, glm, go, golang`
-- Primary stack: `Go` · License: `MIT` (verify license terms before commercial/team adoption)
-- Official documentation & releases: https://ollama.com
+- macOS, Windows, Linux & official Docker image
+- Supports Gemma 4, DeepSeek, Qwen, Llama & Modelfiles
+- Caveat: Larger models need matching system RAM or GPU VRAM
 
 ---
 Curated by **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)** ([GitHub](https://github.com/MeowRepoLab)) · Original project by [ollama/ollama](https://github.com/ollama/ollama)

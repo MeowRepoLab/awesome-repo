@@ -271,6 +271,10 @@ def render_block(catalog: dict, rows: dict[str, dict[str, str]]) -> str:
         "Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.",
         "",
         CATEGORIES_START,
+        "### Quick Jump",
+        "",
+        links,
+        "",
     ]
     for category in catalog["categories"]:
         category_id = category["id"]
