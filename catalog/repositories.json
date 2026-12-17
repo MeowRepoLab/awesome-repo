@@ -1,0 +1,531 @@
+{
+  "categories": [
+    {
+      "id": "ai-models-agents",
+      "title": "AI, Models & Agents",
+      "description": "Models, local inference, AI agents, agent tooling, and LLM-specific efficiency"
+    },
+    {
+      "id": "developer-workflow-performance",
+      "title": "Developer Workflow & Performance",
+      "description": "CLIs, frameworks, testing, terminals, and tools that make development faster"
+    },
+    {
+      "id": "automation-apps-workflows",
+      "title": "Automation, Apps & Workflows",
+      "description": "Workflow engines, internal tools, self-hosted apps, and integrations"
+    },
+    {
+      "id": "data-search-knowledge",
+      "title": "Data, Search & Knowledge",
+      "description": "Collection, conversion, databases, search, retrieval, and knowledge systems"
+    },
+    {
+      "id": "platform-infrastructure-security",
+      "title": "Platform, Infrastructure & Security",
+      "description": "Hosting, networking, observability, deployment, and security operations"
+    }
+  ],
+  "repositories": [
+    {
+      "episode": "001",
+      "repo": "astral-sh/uv",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "002",
+      "repo": "open-webui/open-webui",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "003",
+      "repo": "langgenius/dify",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "004",
+      "repo": "n8n-io/n8n",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "005",
+      "repo": "firecrawl/firecrawl",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "006",
+      "repo": "morluto/rea",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "007",
+      "repo": "ajeetdsouza/zoxide",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "008",
+      "repo": "kubernetes/kubernetes",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "009",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "010",
+      "repo": "career-ops-hq/career-ops",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "011",
+      "repo": "ruvnet/RuView",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "012",
+      "repo": "nestjs/nest",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "013",
+      "repo": "microsoft/markitdown",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "014",
+      "repo": "koala73/worldmonitor",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "015",
+      "repo": "yt-dlp/yt-dlp",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "016",
+      "repo": "microsoft/terminal",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "017",
+      "repo": "NousResearch/hermes-agent",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "018",
+      "repo": "redis/redis",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "019",
+      "repo": "usestrix/strix",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "020",
+      "repo": "AUTOMATIC1111/stable-diffusion-webui",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "021",
+      "repo": "microsoft/playwright",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "022",
+      "repo": "apache/airflow",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "023",
+      "repo": "ohmyzsh/ohmyzsh",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "024",
+      "repo": "googleworkspace/cli",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "025",
+      "repo": "traefik/traefik",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "026",
+      "repo": "Kong/kong",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "027",
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "028",
+      "repo": "meilisearch/meilisearch",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "029",
+      "repo": "caddyserver/caddy",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "030",
+      "repo": "langflow-ai/langflow",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "031",
+      "repo": "prometheus/prometheus",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "032",
+      "repo": "cypress-io/cypress",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "033",
+      "repo": "sharkdp/hyperfine",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "034",
+      "repo": "usememos/memos",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "035",
+      "repo": "ToolJet/ToolJet",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "036",
+      "repo": "louislam/uptime-kuma",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "037",
+      "repo": "ollama/ollama",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "038",
+      "repo": "zhayujie/CowAgent",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "039",
+      "repo": "DeusData/codebase-memory-mcp",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "040",
+      "repo": "KeygraphHQ/shannon",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "041",
+      "repo": "libuv/libuv",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "042",
+      "repo": "github/spec-kit",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "043",
+      "repo": "huginn/huginn",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "044",
+      "repo": "jestjs/jest",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "045",
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "046",
+      "repo": "vercel-labs/agent-desktop",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "047",
+      "repo": "unslothai/unsloth",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "048",
+      "repo": "huggingface/transformers",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "049",
+      "repo": "VectifyAI/PageIndex",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "050",
+      "repo": "usebruno/bruno",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "051",
+      "repo": "medusajs/medusa",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "052",
+      "repo": "Comfy-Org/ComfyUI",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "053",
+      "repo": "promptfoo/promptfoo",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "054",
+      "repo": "FujiwaraChoki/MoneyPrinterV2",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "055",
+      "repo": "google-gemini/gemini-cli",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "056",
+      "repo": "xerj-org/xerj",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "057",
+      "repo": "BaaRai/ARTEX",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "058",
+      "repo": "coollabsio/coolify",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "059",
+      "repo": "Graphify-Labs/graphify",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "060",
+      "repo": "prisma/orm",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "061",
+      "repo": "qdrant/qdrant",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "062",
+      "repo": "bee-san/RustScan",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "063",
+      "repo": "Unitech/pm2",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "064",
+      "repo": "assafelovic/gpt-researcher",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "065",
+      "repo": "OpenHands/OpenHands",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "066",
+      "repo": "Textualize/rich",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "067",
+      "repo": "ratatui/ratatui",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "068",
+      "repo": "seaweedfs/seaweedfs",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "069",
+      "repo": "langchain-ai/langchain",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "070",
+      "repo": "agentscope-ai/QwenPaw",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "071",
+      "repo": "topoteretes/cognee",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "072",
+      "repo": "streamlit/streamlit",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "073",
+      "repo": "dgtlmoon/changedetection.io",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "074",
+      "repo": "rtk-ai/rtk",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "075",
+      "repo": "chubin/cheat.sh",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "076",
+      "repo": "1jehuang/jcode",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "077",
+      "repo": "The-Vibe-Company/quivr",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "078",
+      "repo": "derailed/k9s",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "079",
+      "repo": "JuliusBrussee/caveman",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "080",
+      "repo": "trycua/cua",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "081",
+      "repo": "lissy93/web-check",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "082",
+      "repo": "simstudioai/sim",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "083",
+      "repo": "junegunn/fzf",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "084",
+      "repo": "can1357/oh-my-pi",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "085",
+      "repo": "k3s-io/k3s",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "086",
+      "repo": "pathwaycom/serviette",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "087",
+      "repo": "TauricResearch/TradingAgents",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "088",
+      "repo": "drawdb-io/drawdb",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "089",
+      "repo": "nginx/nginx",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "090",
+      "repo": "codewhale-hq/Codewhale",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "091",
+      "repo": "asciinema/asciinema",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "092",
+      "repo": "harness/harness",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "093",
+      "repo": "Infisical/infisical",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "094",
+      "repo": "QuantumNous/new-api",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "095",
+      "repo": "Twigpine/openclaude",
+      "category": "ai-models-agents"
+    },
+    {
+      "episode": "096",
+      "repo": "koalaman/shellcheck",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "097",
+      "repo": "projectdiscovery/nuclei",
+      "category": "platform-infrastructure-security"
+    },
+    {
+      "episode": "098",
+      "repo": "wechaty/wechaty",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "099",
+      "repo": "taosdata/TDengine",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "100",
+      "repo": "avajs/ava",
+      "category": "developer-workflow-performance"
+    }
+  ]
+}
