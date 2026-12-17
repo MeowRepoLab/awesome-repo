@@ -4,6 +4,17 @@
 
 Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Vulnerability scanner for infrastructure and applications using YAML templates
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/projectdiscovery/nuclei/main/README.md) — checked 2026-12-17.
+- **Check first:** nuclei requires go >= 1.24.2 to install successfully. Run the following command to get the repo
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

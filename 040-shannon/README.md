@@ -4,6 +4,17 @@
 
 Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+AI web and API pentester that validates exploit paths
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md) — checked 2026-12-17.
+- **Check first:** Node.js 22+: required for the recommended npx workflow
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

@@ -4,6 +4,17 @@
 
 Teams-first Multi-agent orchestration for Claude Code
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Multi-agent orchestration toolkit for Claude Code teams
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/Yeachan-Heo/oh-my-claudecode/main/README.md) — checked 2026-12-17.
+- **Check first:** Node.js 20, 22, 23, 24, 25, or 26 (see engines in package.json)
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

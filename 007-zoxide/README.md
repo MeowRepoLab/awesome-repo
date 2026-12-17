@@ -4,6 +4,17 @@
 
 A smarter cd command. Supports all major shells.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Fast directory jumper that learns your most-used paths
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/README.md) — checked 2026-12-17.
+- **Check first:** The minimum supported fzf version is v0.51.0
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

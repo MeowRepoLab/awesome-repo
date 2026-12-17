@@ -4,6 +4,17 @@
 
 🕵️‍♂️ All-in-one OSINT tool for analysing any website
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+All-in-one website analysis and OSINT toolkit for security checks
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/lissy93/web-check/master/.github/README.md) — checked 2026-12-17.
+- **Check first:** Install the prerequisites listed in the Developing section, then run
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

@@ -4,6 +4,17 @@
 
 Computer use CLI for AI agents
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Computer-use command-line interface for AI agents across desktop workflows
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/vercel-labs/agent-desktop/main/README.md) — checked 2026-12-17.
+- **Check first:** Computer use for AI agents: see and operate desktop apps on macOS, Windows, and Linux through the OS accessibility tree
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

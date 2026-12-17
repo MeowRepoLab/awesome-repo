@@ -4,6 +4,17 @@
 
 Stable Diffusion web UI
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Browser UI for running Stable Diffusion image generation locally
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/AUTOMATIC1111/stable-diffusion-webui/master/README.md) — checked 2026-12-17.
+- **Check first:** 1. Install Python 3.10.6 (Newer version of Python does not support torch), checking "Add Python to PATH"
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

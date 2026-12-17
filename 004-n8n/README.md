@@ -4,6 +4,17 @@
 
 Fair-code workflow automation platform with native AI agents and 1,500+ integrations
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Self-hosted workflow automation with integrations, AI nodes, and custom code
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/n8n-io/n8n/master/README.md) — checked 2026-12-17.
+- **Check first:** Code When You Need It: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

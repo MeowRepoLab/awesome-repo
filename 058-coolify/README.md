@@ -4,6 +4,17 @@
 
 An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Self-hosted PaaS for deploying applications, databases, and services
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/coollabsio/coolify/main/README.md) — checked 2026-12-17.
+- **Check first:** Deploy Any stack from GitHub, GitLab, Bitbucket, Gitea or a Docker image, via Railpack, Dockerfile or Compose, with auto-deploy, PR previews, webhooks, rolling updates & rollbacks
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

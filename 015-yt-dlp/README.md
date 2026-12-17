@@ -4,6 +4,17 @@
 
 A feature-rich command-line audio/video downloader
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Command-line downloader for video and audio from many sites
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/README.md) — checked 2026-12-17.
+- **Check first:** ![Windows](https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe)
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

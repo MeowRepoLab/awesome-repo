@@ -4,6 +4,17 @@
 
 Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Visual platform for background AI agents and business workflows
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/simstudioai/sim/main/README.md) — checked 2026-12-17.
+- **Check first:** Needs Node.js 20+ and Docker. See Self-hosting for what it sets up
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

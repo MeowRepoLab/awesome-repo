@@ -4,6 +4,17 @@
 
 Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Agent memory SDK for persistent knowledge and retrieval
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/topoteretes/cognee/main/README.md) — checked 2026-12-17.
+- **Check first:** Let's try Cognee in a few lines of code. Requires Python 3.10–3.14
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

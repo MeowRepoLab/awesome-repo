@@ -4,6 +4,17 @@
 
 Self-hosted ChatGPT-style web UI for local Ollama models and OpenAI-compatible APIs
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Self-hosted chat interface for Ollama, local models, and compatible APIs
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/open-webui/open-webui/main/README.md) — checked 2026-12-17.
+- **Check first:** gpus all Enable Nvidia GPU access for :cuda or :ollama; requires the Nvidia Container Toolkit
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

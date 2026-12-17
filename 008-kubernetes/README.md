@@ -4,6 +4,17 @@
 
 Production-Grade Container Scheduling and Management
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Production container orchestration platform for deploying and managing distributed applications
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/kubernetes/kubernetes/master/README.md) — checked 2026-12-17.
+- **Check first:** Kubernetes project is governed by a framework of principles, values, policies and processes to help our community and constituents towards our shared goals
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

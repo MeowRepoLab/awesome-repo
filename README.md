@@ -10,24 +10,12 @@ Match the episode number or repository name mentioned on **[MeowRepoLab](http://
 
 Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
 
-## 🧭 Browse by Topic
-
-Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
-
-## 🧭 Browse by Topic
-
-Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
-
 <!-- MEOWREPOLAB_CATEGORIES_START -->
-### Quick Jump
-
-[AI, Models & Agents](#category-ai-models-agents) · [Developer Workflow & Performance](#category-developer-workflow-performance) · [Automation, Apps & Workflows](#category-automation-apps-workflows) · [Data, Search & Knowledge](#category-data-search-knowledge) · [Platform, Infrastructure & Security](#category-platform-infrastructure-security)
-
 <a id="category-ai-models-agents"></a>
 <details>
 <summary><strong>AI, Models & Agents</strong> — Models, local inference, AI agents, agent tooling, and LLM-specific efficiency (34 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted chat interface for Ollama, local models, and compatible APIs. | [📂 `./002-open-webui`](./002-open-webui/README.md) |
 | `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual platform for AI apps, RAG pipelines, and workflow APIs. | [📂 `./003-dify`](./003-dify/README.md) |
@@ -70,7 +58,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <details>
 <summary><strong>Developer Workflow & Performance</strong> — CLIs, frameworks, testing, terminals, and tools that make development faster (23 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `001` | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 93.3k) | Fast Python package, environment, and project manager with universal lockfiles. | [📂 `./001-uv`](./001-uv/README.md) |
 | `006` | [morluto/rea](https://github.com/morluto/rea) (★ 501.9k) | Reverse-engineering toolkit for analyzing applications, behavior, and native binaries. | [📂 `./006-rea`](./006-rea/README.md) |
@@ -102,7 +90,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <details>
 <summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (10 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `004` | [n8n-io/n8n](https://github.com/n8n-io/n8n) (★ 214.3k) | Self-hosted workflow automation with integrations, AI nodes, and custom code. | [📂 `./004-n8n`](./004-n8n/README.md) |
 | `010` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (★ 89k) | Local AI job-search agent for finding roles and tailoring applications. | [📂 `./010-career-ops`](./010-career-ops/README.md) |
@@ -121,7 +109,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <details>
 <summary><strong>Data, Search & Knowledge</strong> — Collection, conversion, databases, search, retrieval, and knowledge systems (14 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `005` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★ 220.9k) | Extract dynamic websites into clean Markdown, JSON, and LLM-ready data. | [📂 `./005-firecrawl`](./005-firecrawl/README.md) |
 | `013` | [microsoft/markitdown](https://github.com/microsoft/markitdown) (★ 202.4k) | Converts office files and documents into clean Markdown. | [📂 `./013-markitdown`](./013-markitdown/README.md) |
@@ -144,7 +132,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <details>
 <summary><strong>Platform, Infrastructure & Security</strong> — Hosting, networking, observability, deployment, and security operations (19 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `008` | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (★ 127.7k) | Production container orchestration platform for deploying and managing distributed applications. | [📂 `./008-kubernetes`](./008-kubernetes/README.md) |
 | `014` | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) (★ 95.2k) | Real-time intelligence dashboard for geopolitics, markets, risks, and global events. | [📂 `./014-worldmonitor`](./014-worldmonitor/README.md) |

@@ -4,6 +4,17 @@
 
 Create agents that monitor and act on your behalf. Your agents are standing by!
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Self-hosted agents for monitoring, automation, and event-driven actions
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/huginn/huginn/master/README.md) — checked 2026-12-17.
+- **Check first:** Run bundle and npm install to install dependencies. Node.js is needed for frontend libraries such as Font Awesome
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

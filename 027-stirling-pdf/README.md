@@ -4,6 +4,17 @@
 
 #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Self-hosted PDF editing, conversion, and document-processing toolkit
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/README.md) — checked 2026-12-17.
+- **Check first:** docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

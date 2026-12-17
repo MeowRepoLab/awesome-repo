@@ -4,6 +4,17 @@
 
 Community CLI for Google Workspace APIs.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Command-line client for managing Google Workspace APIs and resources
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/googleworkspace/cli/main/README.md) — checked 2026-12-17.
+- **Check first:** Node.js 18+ — for npm install (or download a pre-built binary from GitHub Releases)
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

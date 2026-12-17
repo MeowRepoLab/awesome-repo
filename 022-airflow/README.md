@@ -4,6 +4,17 @@
 
 Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Workflow orchestration platform for scheduling, authoring, and monitoring data pipelines
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/apache/airflow/main/README.md) — checked 2026-12-17.
+- **Check first:** Python 3.11, 3.12, 3.13, 3.14 3.11, 3.12, 3.13, 3.14
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

@@ -4,6 +4,17 @@
 
 A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+No-code RAG server that keeps answers synchronized with documents
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/pathwaycom/serviette/main/README.md) — checked 2026-12-17.
+- **Check first:** are outside that measurement; it is not a RAM requirement for the whole stack
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

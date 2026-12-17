@@ -4,6 +4,17 @@
 
 A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Rust library for building terminal user interfaces
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/ratatui/ratatui/main/README.md) — checked 2026-12-17.
+- **Check first:** [Ratatui][Ratatui Website] (ˌræ.təˈtu.i) is a Rust crate for cooking up terminal user interfaces
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash
