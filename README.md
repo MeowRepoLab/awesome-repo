@@ -7,7 +7,7 @@ Curating genuinely useful open-source repos and cool tools.
 If you find something helpful here, consider dropping a ⭐ — thanks for stopping by, and have a great day!
 
 ### 🔍 How to Find a Repo From YouTube
-Watch the demos and setup walkthroughs on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**.
+ **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**.
 
 ## 📚 Featured Repositories Index
 
