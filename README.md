@@ -4,15 +4,7 @@ Practical setup guides, verified install commands, and honest trade-offs for hig
 
 ### 🔍 Find a Repository From YouTube
 
-Match the episode number or repository name mentioned on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**, then open its setup folder below. A guide only gains a video link after that video is published.
-
-## 🧭 Browse by Topic
-
-Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
-
-## 🧭 Browse by Topic
-
-Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
+ **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**
 
 ## 🧭 Browse by Topic
 
