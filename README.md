@@ -11,12 +11,15 @@ Practical setup guides, verified install commands, and honest trade-offs for hig
 Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
 
 <!-- MEOWREPOLAB_CATEGORIES_START -->
+### Quick Jump
+
+[AI, Models & Agents (34)](#category-ai-models-agents) · [Developer Workflow & Performance (23)](#category-developer-workflow-performance) · [Automation, Apps & Workflows (11)](#category-automation-apps-workflows) · [Data, Search & Knowledge (14)](#category-data-search-knowledge) · [Platform, Infrastructure & Security (19)](#category-platform-infrastructure-security)
+
 <a id="category-ai-models-agents"></a>
 <details>
 <summary><strong>AI, Models & Agents</strong> — Models, local inference, AI agents, agent tooling, and LLM-specific efficiency (34 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
-| Episode | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted chat interface for Ollama, local models, and compatible APIs. | [📂 `./002-open-webui`](./002-open-webui/README.md) |
 | `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual platform for AI apps, RAG pipelines, and workflow APIs. | [📂 `./003-dify`](./003-dify/README.md) |
@@ -89,7 +92,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 
 <a id="category-automation-apps-workflows"></a>
 <details>
-<summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (10 repos)</summary>
+<summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (11 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
@@ -103,6 +106,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `072` | [streamlit/streamlit](https://github.com/streamlit/streamlit) (★ 46.8k) | Python framework for data apps and interactive dashboards. | [📂 `./072-streamlit`](./072-streamlit/README.md) |
 | `082` | [simstudioai/sim](https://github.com/simstudioai/sim) (★ 30.3k) | Visual platform for background AI agents and business workflows. | [📂 `./082-sim`](./082-sim/README.md) |
 | `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
+| `101` | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★ 80k) | Create MP4 videos programmatically, interactively, or agentically using React and TypeScript | [📂 `./101-remotion`](./101-remotion/README.md) |
 
 </details>
 
@@ -264,6 +268,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
 | `099` | [taosdata/TDengine](https://github.com/taosdata/TDengine) (★ 25.2k) | High-performance time-series database for industrial IoT data. | [📂 `./099-tdengine`](./099-tdengine/README.md) |
 | `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Minimal Node.js test runner for fast test suites. | [📂 `./100-ava`](./100-ava/README.md) |
+| `101` | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★ 80k) | Create MP4 videos programmatically, interactively, or agentically using React and TypeScript | [📂 `./101-remotion`](./101-remotion/README.md) |
 <!-- MEOWREPOLAB_TABLE_END -->
 
 <!-- MEOWREPOLAB_FOOTER_START -->
