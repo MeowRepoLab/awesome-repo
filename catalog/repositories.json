@@ -526,6 +526,11 @@
       "episode": "100",
       "repo": "avajs/ava",
       "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "101",
+      "repo": "remotion-dev/remotion",
+      "category": "automation-apps-workflows"
     }
   ]
 }
