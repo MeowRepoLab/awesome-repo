@@ -265,6 +265,10 @@ def render_block(catalog: dict, rows: dict[str, dict[str, str]]) -> str:
         episode = str(entry["episode"]).zfill(3)
         category_entries[entry["category"]].append((episode, render_row(episode, entry, rows[episode])))
 
+    links = " · ".join(
+        f"[{category['title']} ({len(category_entries[category['id']])})](#category-{category['id']})"
+        for category in catalog["categories"]
+    )
     lines = [
         "## 🧭 Browse by Topic",
         "",
