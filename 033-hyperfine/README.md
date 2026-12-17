@@ -4,6 +4,17 @@
 
 A command-line benchmarking tool
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Command-line benchmark tool for measuring program speed
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/sharkdp/hyperfine/master/README.md) — checked 2026-12-17.
+- **Check first:** By default, hyperfine displays wall-clock time and memory usage
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

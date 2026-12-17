@@ -4,6 +4,17 @@
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Persistent code intelligence graph for AI agents and developers
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/README.md) — checked 2026-12-17.
+- **Check first:** codebase-memory-mcp: local code intelligence for AI agents via MCP
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

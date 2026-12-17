@@ -4,6 +4,17 @@
 
 Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+SDK for building conversational chatbots and RPA automations
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/wechaty/wechaty/main/README.md) — checked 2026-12-17.
+- **Check first:** Wechaty needs Node.js 26 and npm 10 or newer. Install once at the root, then
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

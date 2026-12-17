@@ -4,6 +4,17 @@
 
 💫 Toolkit to help you get started with SDD or any other process!
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Toolkit for specification-driven development, planning, and implementation workflows
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/github/spec-kit/main/README.md) — checked 2026-12-17.
+- **Check first:** You need Python 3.11+, uv,
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

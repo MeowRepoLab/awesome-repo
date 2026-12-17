@@ -4,6 +4,17 @@
 
 Fast, easy and reliable testing for anything that runs in a browser.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Browser testing framework for reliable end-to-end tests
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/cypress-io/cypress/master/README.md) — checked 2026-12-17.
+- **Check first:** Time-travel debugging that snapshots each step of a test, so you can go back and see exactly what happened
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

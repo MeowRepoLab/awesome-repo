@@ -4,6 +4,17 @@
 
 Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Web server with automatic HTTPS and modern protocol support
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/caddyserver/caddy/master/README.md) — checked 2026-12-17.
+- **Check first:** Written in Go, a language with higher memory safety guarantees than other servers
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

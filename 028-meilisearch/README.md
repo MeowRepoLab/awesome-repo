@@ -4,6 +4,17 @@
 
 A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Fast search engine with hybrid and AI-powered search
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/meilisearch/meilisearch/main/README.md) — checked 2026-12-17.
+- **Check first:** Option B: Self-host. Run the open-source engine locally with Docker
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

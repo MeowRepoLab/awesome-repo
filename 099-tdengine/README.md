@@ -4,6 +4,17 @@
 
 High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+High-performance time-series database for industrial IoT data
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/taosdata/TDengine/main/README.md) — checked 2026-12-17.
+- **Check first:** Memory: 4 GB RAM or more recommended
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

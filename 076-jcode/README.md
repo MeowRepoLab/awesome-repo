@@ -4,6 +4,17 @@
 
 High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Rust coding-agent harness for high-throughput multi-agent workflows
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/1jehuang/jcode/master/README.md) — checked 2026-12-17.
+- **Check first:** Run dozens of agents in parallel without melting your machine. More agents, less RAM, no lag
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

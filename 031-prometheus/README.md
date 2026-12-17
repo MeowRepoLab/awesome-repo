@@ -4,6 +4,17 @@
 
 The Prometheus monitoring system and time series database.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Monitoring system and time-series database for infrastructure metrics
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/prometheus/prometheus/main/README.md) — checked 2026-12-17.
+- **Check first:** ![Docker Repository on Quay][quay]
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

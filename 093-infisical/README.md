@@ -4,6 +4,17 @@
 
 Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Secrets management platform for applications, certificates, and AI agents
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/Infisical/infisical/main/README.md) — checked 2026-12-17.
+- **Check first:** git clone https://github.com/Infisical/infisical && cd "$(basename $ .git)" && cp .env.example .env && docker compose -f docker-compose.prod.yml up
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

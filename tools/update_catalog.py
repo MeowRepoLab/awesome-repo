@@ -265,10 +265,6 @@ def render_block(catalog: dict, rows: dict[str, dict[str, str]]) -> str:
         episode = str(entry["episode"]).zfill(3)
         category_entries[entry["category"]].append((episode, render_row(episode, entry, rows[episode])))
 
-    links = " · ".join(
-        f"[{category['title']}](#category-{category['id']})"
-        for category in catalog["categories"]
-    )
     lines = [
         "## 🧭 Browse by Topic",
         "",
@@ -289,7 +285,7 @@ def render_block(catalog: dict, rows: dict[str, dict[str, str]]) -> str:
                 "<details>",
                 f"<summary><strong>{category['title']}</strong> — {category['description']} ({len(entries)} repos)</summary>",
                 "",
-                "| Episode | Repository | What It Does | Setup Folder |",
+                "| # | Repository | What It Does | Setup Folder |",
                 "| :--- | :--- | :--- | :--- |",
             ]
         )
@@ -306,7 +302,11 @@ def replace_category_block(readme_path: Path, rendered: str) -> None:
             raise ValueError("README has an incomplete category-anchor pair.")
         before, rest = content.split(CATEGORIES_START, 1)
         _, after = rest.split(CATEGORIES_END, 1)
-        readme_path.write_text(before.rstrip() + "\n\n" + rendered + after, encoding="utf-8")
+        heading = "## 🧭 Browse by Topic"
+        heading_pos = before.find(heading)
+        if heading_pos >= 0:
+            before = before[:heading_pos]
+        readme_path.write_text(before.rstrip() + "\n\n" + rendered + "\n\n" + after.lstrip(), encoding="utf-8")
         return
     index_heading = "## 📚 Featured Repositories Index"
     if index_heading not in content:

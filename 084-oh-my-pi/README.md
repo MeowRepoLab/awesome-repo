@@ -4,6 +4,17 @@
 
 ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Coding agent with IDE integration and configurable tools
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/can1357/oh-my-pi/main/README.md) — checked 2026-12-17.
+- **Check first:** 13 · Memory the agent curates
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

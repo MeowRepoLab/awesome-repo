@@ -4,6 +4,17 @@
 
 Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Node.js process manager with clustering and load balancing
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/Unitech/pm2/master/README.md) — checked 2026-12-17.
+- **Check first:** Works on Linux, macOS, and Windows. Supports Node.js 18+ and Bun 1+
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

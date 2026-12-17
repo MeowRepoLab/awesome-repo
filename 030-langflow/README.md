@@ -4,6 +4,17 @@
 
 Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Visual builder for AI agents, RAG pipelines, and deployments
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/langflow-ai/langflow/main/README.md) — checked 2026-12-17.
+- **Check first:** Requires Python 3.11 through 3.14 and uv (recommended package manager)
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

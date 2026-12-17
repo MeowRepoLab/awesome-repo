@@ -4,6 +4,17 @@
 
 TradingAgents: Towards Agentic Finance Research
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Multi-agent framework for finance research and market analysis
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/TauricResearch/TradingAgents/main/README.md) — checked 2026-12-17.
+- **Check first:** Review the upstream installation guide for the current platform and runtime requirements.
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

@@ -4,6 +4,17 @@
 
 An autonomous agent that conducts deep research on any data using any LLM providers
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Autonomous research agent that gathers and synthesizes web information
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/assafelovic/gpt-researcher/main/README.md) — checked 2026-12-17.
+- **Check first:** 📂 Maintains memory and context throughout research
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

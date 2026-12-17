@@ -4,6 +4,17 @@
 
 Extremely fast Python package & project manager written in Rust by Astral (10–100x faster than pip with warm cache)
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Fast Python package, environment, and project manager with universal lockfiles
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/astral-sh/uv/main/README.md) — checked 2026-12-17.
+- **Check first:** $ uv venv --python 3.12.0
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

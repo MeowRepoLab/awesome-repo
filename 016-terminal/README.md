@@ -4,6 +4,17 @@
 
 The new Windows Terminal and the original Windows console host, all in the same place!
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Modern Windows terminal emulator and console host
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/microsoft/terminal/main/README.md) — checked 2026-12-17.
+- **Check first:** Windows Terminal requires Windows 10 2004 (build 19041) or later
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

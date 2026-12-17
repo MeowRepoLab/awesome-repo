@@ -4,6 +4,17 @@
 
 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Document indexing system for vectorless, reasoning-based RAG
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/VectifyAI/PageIndex/main/README.md) — checked 2026-12-17.
+- **Check first:** submitdocument builds the tree on your machine: the structure comes from the PDF's own layout, without an LLM, and the index model only writes node summaries and refines the tree
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash

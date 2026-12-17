@@ -10,23 +10,12 @@ Practical setup guides, verified install commands, and honest trade-offs for hig
 
 Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
 
-## 🧭 Browse by Topic
-
-Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
-
-## 🧭 Browse by Topic
-
-Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.
-
 <!-- MEOWREPOLAB_CATEGORIES_START -->
-### Quick Jump
-
-[AI, Models & Agents](#category-ai-models-agents) · [Developer Workflow & Performance](#category-developer-workflow-performance) · [Automation, Apps & Workflows](#category-automation-apps-workflows) · [Data, Search & Knowledge](#category-data-search-knowledge) · [Platform, Infrastructure & Security](#category-platform-infrastructure-security)
-
 <a id="category-ai-models-agents"></a>
 <details>
 <summary><strong>AI, Models & Agents</strong> — Models, local inference, AI agents, agent tooling, and LLM-specific efficiency (34 repos)</summary>
 
+| # | Repository | What It Does | Setup Folder |
 | Episode | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted chat interface for Ollama, local models, and compatible APIs. | [📂 `./002-open-webui`](./002-open-webui/README.md) |
@@ -36,7 +25,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `017` | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (★ 273.6k) | Tool-using AI agent with memory designed to improve through long-running work. | [📂 `./017-hermes-agent`](./017-hermes-agent/README.md) |
 | `020` | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) (★ 165.4k) | Browser UI for running Stable Diffusion image generation locally. | [📂 `./020-stable-diffusion-webui`](./020-stable-diffusion-webui/README.md) |
 | `030` | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) (★ 157.3k) | Visual builder for AI agents, RAG pipelines, and deployments. | [📂 `./030-langflow`](./030-langflow/README.md) |
-| `037` | [ollama/ollama](https://github.com/ollama/ollama) (★ 190.5k) | Run and manage local language models on your machine. | [📂 `./037-ollama`](./037-ollama/README.md) |
+| `037` | [ollama/ollama](https://github.com/ollama/ollama) (★ 190.4k) | Run and manage local language models on your machine. | [📂 `./037-ollama`](./037-ollama/README.md) |
 | `038` | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) (★ 48.4k) | Self-hosted personal AI assistant and multi-agent task harness. | [📂 `./038-cowagent`](./038-cowagent/README.md) |
 | `039` | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (★ 50.1k) | Persistent code intelligence graph for AI agents and developers. | [📂 `./039-codebase-memory-mcp`](./039-codebase-memory-mcp/README.md) |
 | `045` | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (★ 41.4k) | Multi-agent orchestration toolkit for Claude Code teams. | [📂 `./045-oh-my-claudecode`](./045-oh-my-claudecode/README.md) |
@@ -70,7 +59,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <details>
 <summary><strong>Developer Workflow & Performance</strong> — CLIs, frameworks, testing, terminals, and tools that make development faster (23 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `001` | [astral-sh/uv](https://github.com/astral-sh/uv) (★ 93.3k) | Fast Python package, environment, and project manager with universal lockfiles. | [📂 `./001-uv`](./001-uv/README.md) |
 | `006` | [morluto/rea](https://github.com/morluto/rea) (★ 501.9k) | Reverse-engineering toolkit for analyzing applications, behavior, and native binaries. | [📂 `./006-rea`](./006-rea/README.md) |
@@ -100,9 +89,9 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 
 <a id="category-automation-apps-workflows"></a>
 <details>
-<summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (11 repos)</summary>
+<summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (10 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `004` | [n8n-io/n8n](https://github.com/n8n-io/n8n) (★ 214.3k) | Self-hosted workflow automation with integrations, AI nodes, and custom code. | [📂 `./004-n8n`](./004-n8n/README.md) |
 | `010` | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (★ 89k) | Local AI job-search agent for finding roles and tailoring applications. | [📂 `./010-career-ops`](./010-career-ops/README.md) |
@@ -114,7 +103,6 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `072` | [streamlit/streamlit](https://github.com/streamlit/streamlit) (★ 46.8k) | Python framework for data apps and interactive dashboards. | [📂 `./072-streamlit`](./072-streamlit/README.md) |
 | `082` | [simstudioai/sim](https://github.com/simstudioai/sim) (★ 30.3k) | Visual platform for background AI agents and business workflows. | [📂 `./082-sim`](./082-sim/README.md) |
 | `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
-| `101` | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★ 80k) | Create MP4 videos programmatically, interactively, or agentically using React and TypeScript | [📂 `./101-remotion`](./101-remotion/README.md) |
 
 </details>
 
@@ -122,11 +110,11 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <details>
 <summary><strong>Data, Search & Knowledge</strong> — Collection, conversion, databases, search, retrieval, and knowledge systems (14 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `005` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★ 220.9k) | Extract dynamic websites into clean Markdown, JSON, and LLM-ready data. | [📂 `./005-firecrawl`](./005-firecrawl/README.md) |
 | `013` | [microsoft/markitdown](https://github.com/microsoft/markitdown) (★ 202.4k) | Converts office files and documents into clean Markdown. | [📂 `./013-markitdown`](./013-markitdown/README.md) |
-| `015` | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★ 216.2k) | Command-line downloader for video and audio from many sites. | [📂 `./015-yt-dlp`](./015-yt-dlp/README.md) |
+| `015` | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★ 216.1k) | Command-line downloader for video and audio from many sites. | [📂 `./015-yt-dlp`](./015-yt-dlp/README.md) |
 | `018` | [redis/redis](https://github.com/redis/redis) (★ 78k) | In-memory data platform for caching, real-time data, search, and vectors. | [📂 `./018-redis`](./018-redis/README.md) |
 | `028` | [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) (★ 60.2k) | Fast search engine with hybrid and AI-powered search. | [📂 `./028-meilisearch`](./028-meilisearch/README.md) |
 | `034` | [usememos/memos](https://github.com/usememos/memos) (★ 65.1k) | Self-hosted private notes and personal knowledge timeline. | [📂 `./034-memos`](./034-memos/README.md) |
@@ -145,7 +133,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <details>
 <summary><strong>Platform, Infrastructure & Security</strong> — Hosting, networking, observability, deployment, and security operations (19 repos)</summary>
 
-| Episode | Repository | What It Does | Setup Folder |
+| # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `008` | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) (★ 127.7k) | Production container orchestration platform for deploying and managing distributed applications. | [📂 `./008-kubernetes`](./008-kubernetes/README.md) |
 | `014` | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) (★ 95.2k) | Real-time intelligence dashboard for geopolitics, markets, risks, and global events. | [📂 `./014-worldmonitor`](./014-worldmonitor/README.md) |
@@ -190,7 +178,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `012` | [nestjs/nest](https://github.com/nestjs/nest) (★ 77.2k) | TypeScript framework for building scalable Node.js APIs and backend services. | [📂 `./012-nest`](./012-nest/README.md) |
 | `013` | [microsoft/markitdown](https://github.com/microsoft/markitdown) (★ 202.4k) | Converts office files and documents into clean Markdown. | [📂 `./013-markitdown`](./013-markitdown/README.md) |
 | `014` | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) (★ 95.2k) | Real-time intelligence dashboard for geopolitics, markets, risks, and global events. | [📂 `./014-worldmonitor`](./014-worldmonitor/README.md) |
-| `015` | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★ 216.2k) | Command-line downloader for video and audio from many sites. | [📂 `./015-yt-dlp`](./015-yt-dlp/README.md) |
+| `015` | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★ 216.1k) | Command-line downloader for video and audio from many sites. | [📂 `./015-yt-dlp`](./015-yt-dlp/README.md) |
 | `016` | [microsoft/terminal](https://github.com/microsoft/terminal) (★ 105.7k) | Modern Windows terminal emulator and console host. | [📂 `./016-terminal`](./016-terminal/README.md) |
 | `017` | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (★ 273.6k) | Tool-using AI agent with memory designed to improve through long-running work. | [📂 `./017-hermes-agent`](./017-hermes-agent/README.md) |
 | `018` | [redis/redis](https://github.com/redis/redis) (★ 78k) | In-memory data platform for caching, real-time data, search, and vectors. | [📂 `./018-redis`](./018-redis/README.md) |
@@ -212,7 +200,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `034` | [usememos/memos](https://github.com/usememos/memos) (★ 65.1k) | Self-hosted private notes and personal knowledge timeline. | [📂 `./034-memos`](./034-memos/README.md) |
 | `035` | [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet) (★ 41.4k) | Visual platform for building internal tools, dashboards, apps, and workflows. | [📂 `./035-tooljet`](./035-tooljet/README.md) |
 | `036` | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) (★ 95.6k) | Self-hosted uptime monitoring, alerts, and public status dashboard. | [📂 `./036-uptime-kuma`](./036-uptime-kuma/README.md) |
-| `037` | [ollama/ollama](https://github.com/ollama/ollama) (★ 190.5k) | Run and manage local language models on your machine. | [📂 `./037-ollama`](./037-ollama/README.md) |
+| `037` | [ollama/ollama](https://github.com/ollama/ollama) (★ 190.4k) | Run and manage local language models on your machine. | [📂 `./037-ollama`](./037-ollama/README.md) |
 | `038` | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) (★ 48.4k) | Self-hosted personal AI assistant and multi-agent task harness. | [📂 `./038-cowagent`](./038-cowagent/README.md) |
 | `039` | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (★ 50.1k) | Persistent code intelligence graph for AI agents and developers. | [📂 `./039-codebase-memory-mcp`](./039-codebase-memory-mcp/README.md) |
 | `040` | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) (★ 54.7k) | AI web and API pentester that validates exploit paths. | [📂 `./040-shannon`](./040-shannon/README.md) |
@@ -276,7 +264,6 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
 | `099` | [taosdata/TDengine](https://github.com/taosdata/TDengine) (★ 25.2k) | High-performance time-series database for industrial IoT data. | [📂 `./099-tdengine`](./099-tdengine/README.md) |
 | `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Minimal Node.js test runner for fast test suites. | [📂 `./100-ava`](./100-ava/README.md) |
-| `101` | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★ 80k) | Create MP4 videos programmatically, interactively, or agentically using React and TypeScript | [📂 `./101-remotion`](./101-remotion/README.md) |
 <!-- MEOWREPOLAB_TABLE_END -->
 
 <!-- MEOWREPOLAB_FOOTER_START -->

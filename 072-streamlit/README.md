@@ -4,6 +4,17 @@
 
 Streamlit — The agent-native framework for data apps and dashboards.
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Python framework for data apps and interactive dashboards
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/streamlit/streamlit/master/README.md) — checked 2026-12-17.
+- **Check first:** Review the upstream installation guide for the current platform and runtime requirements.
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands
 
 ```bash
