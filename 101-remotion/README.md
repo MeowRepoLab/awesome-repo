@@ -11,8 +11,8 @@ Create MP4 videos programmatically, interactively, or agentically using React an
 
 ## ⚙️ Requirements & Notes
 
-- **Verified upstream:** [Official README](https://raw.githubusercontent.com/remotion-dev/remotion/main/README.md) — checked 2026-12-17.
-- **Check first:** Requires Node.js; free under the Remotion License for individuals and for-profit teams up to 3 staff (4+ employee for-profit orgs require a company license).
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/remotion-dev/remotion/main/README.md) — checked 2026-12-18.
+- **Check first:** Install Node.js, then run the documented `npx create-video@latest` starter command.
 - **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
 <!-- MEOWREPOLAB_REQUIREMENTS_END -->
 

@@ -12,7 +12,7 @@ Cross-platform asynchronous I/O library for high-performance networking
 ## ⚙️ Requirements & Notes
 
 - **Verified upstream:** [Official README](https://raw.githubusercontent.com/libuv/libuv/master/README.md) — checked 2026-12-17.
-- **Check first:** following prerequisites
+- **Check first:** Review the upstream build prerequisites for your operating system before compiling from source.
 - **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
 <!-- MEOWREPOLAB_REQUIREMENTS_END -->
 ## ⚡ Quick Install Commands

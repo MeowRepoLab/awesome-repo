@@ -34,8 +34,13 @@ def plain_text(text: str) -> str:
 
 
 def choose_signal(evidence: list[str]) -> str:
-    clean = [plain_text(line) for line in evidence]
-    clean = [line for line in clean if "<" not in line and "badge" not in line.lower()]
+    clean = [plain_text(line) for line in evidence if not re.match(r"^\s*(?:!\[|[-*]\s*\[)", line)]
+    clean = [
+        line for line in clean
+        if "<" not in line and "badge" not in line.lower()
+        and not re.search(r"\b(?:type|run|install|use|see|following|below)\s*:?$", line, re.IGNORECASE)
+        and not line.startswith("!")
+    ]
     candidates = [line for line in clean if STRONG_SIGNAL.search(line) and 18 <= len(line) <= 230]
     if candidates:
         def score(line: str) -> int:
@@ -91,6 +96,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Add source-backed requirements notes to setup guides.")
     parser.add_argument("--hub-dir", type=Path, default=Path(__file__).resolve().parents[1])
     parser.add_argument("--evidence", type=Path, action="append", required=True, help="JSON produced by audit_requirements.py; may be supplied more than once")
+    parser.add_argument("--episodes", help="Comma-separated episode numbers to update; defaults to episodes present in evidence")
     parser.add_argument("--allow-incomplete", action="store_true", help="Skip guides without an upstream evidence record")
     args = parser.parse_args()
 
@@ -100,12 +106,15 @@ def main() -> int:
         for document in evidence_docs
         for item in document["repositories"]
     }
+    selected = {part.strip().zfill(3) for part in args.episodes.split(",")} if args.episodes else set(records)
     master_readme = (args.hub_dir / "README.md").read_text(encoding="utf-8")
     summaries = {match.group("episode"): plain_text(match.group("summary")) for match in SUMMARY_ROW.finditer(master_readme)}
     missing: list[str] = []
     updated = 0
     for guide in sorted(args.hub_dir.glob("[0-9][0-9][0-9]-*/README.md")):
         episode = guide.parent.name[:3]
+        if episode not in selected:
+            continue
         record_data = records.get(episode)
         if not record_data or record_data[0].get("error"):
             missing.append(episode)
