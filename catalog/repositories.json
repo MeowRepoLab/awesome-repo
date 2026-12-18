@@ -531,6 +531,56 @@
       "episode": "101",
       "repo": "remotion-dev/remotion",
       "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "102",
+      "repo": "duckdb/duckdb",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "103",
+      "repo": "pandas-dev/pandas",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "104",
+      "repo": "pola-rs/polars",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "105",
+      "repo": "apache/arrow",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "106",
+      "repo": "matplotlib/matplotlib",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "107",
+      "repo": "plotly/plotly.py",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "108",
+      "repo": "vega/altair",
+      "category": "data-search-knowledge"
+    },
+    {
+      "episode": "109",
+      "repo": "python-pillow/Pillow",
+      "category": "automation-apps-workflows"
+    },
+    {
+      "episode": "110",
+      "repo": "pallets/click",
+      "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "111",
+      "repo": "tqdm/tqdm",
+      "category": "developer-workflow-performance"
     }
   ]
 }

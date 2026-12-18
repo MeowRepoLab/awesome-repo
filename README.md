@@ -4,7 +4,13 @@ Practical setup guides, verified install commands, and honest trade-offs for hig
 
 ### 🔍 Find a Repository From YouTube
 
- **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**
+Match the episode number or repository name mentioned on [MeowRepoLab](http://www.youtube.com/@MeowRepoLab), then open its setup folder in the index below. Guides are organized by topic as well as episode number.
+
+## Explore more repositories
+
+Explore 1,000 repositories across 111 numbered setup guides and 889 additional [topic matches](catalog/README.md). The discovery lists link directly to upstream projects. Numbered setup guides follow below.
+
+[AI and agents](catalog/discover/ai-models-agents.md) · [Developer tools](catalog/discover/developer-workflow-performance.md) · [Automation and apps](catalog/discover/automation-apps-workflows.md) · [Data and search](catalog/discover/data-search-knowledge.md) · [Infrastructure](catalog/discover/platform-infrastructure-security.md)
 
 ## 🧭 Browse by Topic
 
@@ -16,7 +22,6 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 <summary><strong>AI, Models & Agents</strong> — Models, local inference, AI agents, agent tooling, and LLM-specific efficiency (34 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
-| Episode | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
 | `002` | [open-webui/open-webui](https://github.com/open-webui/open-webui) (★ 161.2k) | Self-hosted chat interface for Ollama, local models, and compatible APIs. | [📂 `./002-open-webui`](./002-open-webui/README.md) |
 | `003` | [langgenius/dify](https://github.com/langgenius/dify) (★ 163.1k) | Visual platform for AI apps, RAG pipelines, and workflow APIs. | [📂 `./003-dify`](./003-dify/README.md) |
@@ -57,7 +62,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 
 <a id="category-developer-workflow-performance"></a>
 <details>
-<summary><strong>Developer Workflow & Performance</strong> — CLIs, frameworks, testing, terminals, and tools that make development faster (23 repos)</summary>
+<summary><strong>Developer Workflow & Performance</strong> — CLIs, frameworks, testing, terminals, and tools that make development faster (25 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
@@ -84,12 +89,14 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `091` | [asciinema/asciinema](https://github.com/asciinema/asciinema) (★ 18k) | Record, share, and replay terminal sessions in the browser. | [📂 `./091-asciinema`](./091-asciinema/README.md) |
 | `096` | [koalaman/shellcheck](https://github.com/koalaman/shellcheck) (★ 40.5k) | Static analysis tool for shell scripts and portability errors. | [📂 `./096-shellcheck`](./096-shellcheck/README.md) |
 | `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Minimal Node.js test runner for fast test suites. | [📂 `./100-ava`](./100-ava/README.md) |
+| `110` | [pallets/click](https://github.com/pallets/click) (★ 17.9k) | Validate command line arguments and generate help text for Python scripts | [📂 `./110-click`](./110-click/README.md) |
+| `111` | [tqdm/tqdm](https://github.com/tqdm/tqdm) (★ 31.4k) | Display progress and estimated completion time for loops in Python terminals | [📂 `./111-tqdm`](./111-tqdm/README.md) |
 
 </details>
 
 <a id="category-automation-apps-workflows"></a>
 <details>
-<summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (10 repos)</summary>
+<summary><strong>Automation, Apps & Workflows</strong> — Workflow engines, internal tools, self-hosted apps, and integrations (12 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
@@ -103,12 +110,14 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `072` | [streamlit/streamlit](https://github.com/streamlit/streamlit) (★ 46.8k) | Python framework for data apps and interactive dashboards. | [📂 `./072-streamlit`](./072-streamlit/README.md) |
 | `082` | [simstudioai/sim](https://github.com/simstudioai/sim) (★ 30.3k) | Visual platform for background AI agents and business workflows. | [📂 `./082-sim`](./082-sim/README.md) |
 | `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
+| `101` | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★ 80k) | Create MP4 videos programmatically, interactively, or agentically using React and TypeScript | [📂 `./101-remotion`](./101-remotion/README.md) |
+| `109` | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) (★ 14.1k) | Resize images to fit a bounding box while preserving their proportions | [📂 `./109-pillow`](./109-pillow/README.md) |
 
 </details>
 
 <a id="category-data-search-knowledge"></a>
 <details>
-<summary><strong>Data, Search & Knowledge</strong> — Collection, conversion, databases, search, retrieval, and knowledge systems (14 repos)</summary>
+<summary><strong>Data, Search & Knowledge</strong> — Collection, conversion, databases, search, retrieval, and knowledge systems (21 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
@@ -126,6 +135,13 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `077` | [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) (★ 39.7k) | Engine for continuous ingestion, hybrid search, alerts, and monitoring. | [📂 `./077-quivr`](./077-quivr/README.md) |
 | `088` | [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) (★ 40.5k) | Browser-based database diagram editor and SQL generator. | [📂 `./088-drawdb`](./088-drawdb/README.md) |
 | `099` | [taosdata/TDengine](https://github.com/taosdata/TDengine) (★ 25.2k) | High-performance time-series database for industrial IoT data. | [📂 `./099-tdengine`](./099-tdengine/README.md) |
+| `102` | [duckdb/duckdb](https://github.com/duckdb/duckdb) (★ 44.1k) | Query CSV files directly with SQL inside a local Python process | [📂 `./102-duckdb`](./102-duckdb/README.md) |
+| `103` | [pandas-dev/pandas](https://github.com/pandas-dev/pandas) (★ 50.8k) | Read messy spreadsheets and preserve text identifiers when importing CSV data | [📂 `./103-pandas`](./103-pandas/README.md) |
+| `104` | [pola-rs/polars](https://github.com/pola-rs/polars) (★ 40.8k) | Inspect lazy queries and filter CSV rows before collecting results in Python | [📂 `./104-polars`](./104-polars/README.md) |
+| `105` | [apache/arrow](https://github.com/apache/arrow) (★ 17.4k) | Store typed tables in Parquet and read only selected columns back | [📂 `./105-arrow`](./105-arrow/README.md) |
+| `106` | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) (★ 23.6k) | Create labeled static charts and export them as images from Python | [📂 `./106-matplotlib`](./106-matplotlib/README.md) |
+| `107` | [plotly/plotly.py](https://github.com/plotly/plotly.py) (★ 19.0k) | Build interactive Python charts with tooltips and share them as HTML files | [📂 `./107-plotly.py`](./107-plotly.py/README.md) |
+| `108` | [vega/altair](https://github.com/vega/altair) (★ 10.5k) | Map data fields to chart axes using declarative visualization in Python | [📂 `./108-altair`](./108-altair/README.md) |
 
 </details>
 
@@ -264,6 +280,17 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `098` | [wechaty/wechaty](https://github.com/wechaty/wechaty) (★ 23.7k) | SDK for building conversational chatbots and RPA automations. | [📂 `./098-wechaty`](./098-wechaty/README.md) |
 | `099` | [taosdata/TDengine](https://github.com/taosdata/TDengine) (★ 25.2k) | High-performance time-series database for industrial IoT data. | [📂 `./099-tdengine`](./099-tdengine/README.md) |
 | `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Minimal Node.js test runner for fast test suites. | [📂 `./100-ava`](./100-ava/README.md) |
+| `101` | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★ 80k) | Create MP4 videos programmatically, interactively, or agentically using React and TypeScript | [📂 `./101-remotion`](./101-remotion/README.md) |
+| `102` | [duckdb/duckdb](https://github.com/duckdb/duckdb) (★ 44.1k) | Query CSV files directly with SQL inside a local Python process | [📂 `./102-duckdb`](./102-duckdb/README.md) |
+| `103` | [pandas-dev/pandas](https://github.com/pandas-dev/pandas) (★ 50.8k) | Read messy spreadsheets and preserve text identifiers when importing CSV data | [📂 `./103-pandas`](./103-pandas/README.md) |
+| `104` | [pola-rs/polars](https://github.com/pola-rs/polars) (★ 40.8k) | Inspect lazy queries and filter CSV rows before collecting results in Python | [📂 `./104-polars`](./104-polars/README.md) |
+| `105` | [apache/arrow](https://github.com/apache/arrow) (★ 17.4k) | Store typed tables in Parquet and read only selected columns back | [📂 `./105-arrow`](./105-arrow/README.md) |
+| `106` | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) (★ 23.6k) | Create labeled static charts and export them as images from Python | [📂 `./106-matplotlib`](./106-matplotlib/README.md) |
+| `107` | [plotly/plotly.py](https://github.com/plotly/plotly.py) (★ 19.0k) | Build interactive Python charts with tooltips and share them as HTML files | [📂 `./107-plotly.py`](./107-plotly.py/README.md) |
+| `108` | [vega/altair](https://github.com/vega/altair) (★ 10.5k) | Map data fields to chart axes using declarative visualization in Python | [📂 `./108-altair`](./108-altair/README.md) |
+| `109` | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) (★ 14.1k) | Resize images to fit a bounding box while preserving their proportions | [📂 `./109-pillow`](./109-pillow/README.md) |
+| `110` | [pallets/click](https://github.com/pallets/click) (★ 17.9k) | Validate command line arguments and generate help text for Python scripts | [📂 `./110-click`](./110-click/README.md) |
+| `111` | [tqdm/tqdm](https://github.com/tqdm/tqdm) (★ 31.4k) | Display progress and estimated completion time for loops in Python terminals | [📂 `./111-tqdm`](./111-tqdm/README.md) |
 <!-- MEOWREPOLAB_TABLE_END -->
 
 <!-- MEOWREPOLAB_FOOTER_START -->

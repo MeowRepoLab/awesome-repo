@@ -4,6 +4,18 @@
 
 Create MP4 videos programmatically, interactively, or agentically using React and TypeScript
 
+<!-- MEOWREPOLAB_REQUIREMENTS_START -->
+## ✅ Best For
+
+Create MP4 videos programmatically, interactively, or agentically using React and TypeScript
+
+## ⚙️ Requirements & Notes
+
+- **Verified upstream:** [Official README](https://raw.githubusercontent.com/remotion-dev/remotion/main/README.md) — checked 2026-12-18.
+- **Check first:** Install Node.js, then run the documented `npx create-video@latest` starter command.
+- **Before production use:** Follow the upstream compatibility and deployment guidance; the quick command above is a starting point, not a full production configuration.
+<!-- MEOWREPOLAB_REQUIREMENTS_END -->
+
 ## ⚡ Quick Install Commands
 
 ```bash

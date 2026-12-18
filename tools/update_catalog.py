@@ -9,6 +9,7 @@ and generates the separate, collapsible browse block from that metadata.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -271,10 +272,6 @@ def render_block(catalog: dict, rows: dict[str, dict[str, str]]) -> str:
         "Use the compact topic lists to find a tool by job. Every repository remains in the master index below, ordered by episode number.",
         "",
         CATEGORIES_START,
-        "### Quick Jump",
-        "",
-        links,
-        "",
     ]
     for category in catalog["categories"]:
         category_id = category["id"]
@@ -385,6 +382,28 @@ def main() -> int:
         if args.add:
             add_entry(catalog, rows, args.add, args.category, args.summary)
         issues = validate(hub_dir, catalog, rows)
+        discovery = hub_dir / "catalog" / "discover"
+        names = {item["repo"].casefold() for item in catalog["repositories"]}
+        if discovery.is_dir():
+            for category in catalog["categories"]:
+                topic_path = discovery / (category["id"] + ".md")
+                if not topic_path.is_file():
+                    issues.append(f"Missing {topic_path}")
+                    continue
+                for line in topic_path.read_text(encoding="utf-8").splitlines():
+                    if not line.startswith("| ["):
+                        continue
+                    item = re.fullmatch(r"\| \[([\w.-]+/[\w.-]+)\]\(https://github.com/\1\) \| [\w-]+ \| (.+) \|", line)
+                    if not item or not 7 <= word_count(html.unescape(item[2])) <= 15:
+                        issues.append(f"Invalid discovery row in {topic_path.name}: {line[:70]}")
+                        continue
+                    name = item[1].casefold()
+                    if name in names:
+                        issues.append(f"Duplicate {name}. Remove the discovery row when adding a guide.")
+                    names.add(name)
+            print(f"Directory: {len(names)} unique repositories including {len(rows)} guides.")
+        if not issues and not args.write and render_block(catalog, rows) not in readme_path.read_text(encoding="utf-8"):
+            issues.append("Category section is stale. Run update_catalog.py --write.")
         if issues:
             for issue in issues:
                 print(f"[FAIL] {issue}")
