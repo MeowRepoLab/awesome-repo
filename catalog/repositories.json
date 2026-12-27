@@ -581,6 +581,12 @@
       "episode": "111",
       "repo": "tqdm/tqdm",
       "category": "developer-workflow-performance"
+    },
+    {
+      "episode": "112",
+      "repo": "ThamaraiselvanS2005/prism",
+      "category": "developer-workflow-performance",
+      "community_issue": 21
     }
   ]
 }
