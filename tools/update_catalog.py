@@ -160,6 +160,7 @@ def master_rows(readme_path: Path) -> dict[str, dict[str, str]]:
             "summary": match.group("summary"),
             "prefix": line[: match.start("summary")].rstrip(),
             "suffix": line[match.end("summary") :].lstrip(),
+            "guide": match.group("setup").rsplit("](", 1)[1][:-1],
         }
     if not rows:
         raise ValueError("The master table has no episode rows.")
@@ -221,8 +222,15 @@ def validate(hub_dir: Path, catalog: dict, rows: dict[str, dict[str, str]]) -> l
             issues.append(f"Category {category_id!r} needs a title and description.")
 
     by_episode: dict[str, dict] = {}
+    community_issues: set[int] = set()
     for entry in entries:
         episode = str(entry.get("episode", "")).zfill(3)
+        if "community_issue" in entry:
+            number = entry["community_issue"]
+            if type(number) is not int or number <= 0 or number in community_issues:
+                issues.append(f"Episode {episode} needs a unique positive community issue number.")
+            else:
+                community_issues.add(number)
         category = str(entry.get("category", ""))
         repo = str(entry.get("repo", ""))
         if episode in by_episode:
@@ -319,22 +327,41 @@ def replace_master_block(readme_path: Path, rendered: str) -> None:
     readme_path.write_text(before + rendered + after, encoding="utf-8")
 
 
-def ensure_footer(readme_path: Path) -> None:
-    """Replace an empty trailing rule with a useful, stable call to action."""
-    content = readme_path.read_text(encoding="utf-8").rstrip()
+def render_footer(catalog: dict, rows: dict) -> str:
+    picks = []
+    for entry in catalog["repositories"]:
+        if "community_issue" not in entry:
+            continue
+        episode = str(entry["episode"]).zfill(3)
+        issue = entry["community_issue"]
+        row = rows[episode]
+        link = row["guide"]
+        picks.append(f"- [#{episode} · {entry['repo']}]({link}) — {entry_summary(entry, row).rstrip('.')}. [Suggestion #{issue}](https://github.com/MeowRepoLab/awesome-repo/issues/{issue})")
     footer = "\n".join(
         [
             FOOTER_START,
             "---",
             "",
+            "## Community Picks",
+            "",
+            "Readers and maintainers suggested these tools. We reproduced the examples in each guide before listing them.",
+            "",
+            *picks,
+            "",
             "## Suggest a Repository",
             "",
-            "Found a developer tool worth featuring? [Open an issue with the repository link](https://github.com/MeowRepoLab/awesome-repo/issues/new?title=Repository%20suggestion).",
+            "[Suggest a tool](https://github.com/MeowRepoLab/awesome-repo/issues/new?template=community-pick.md) with a small example and its expected result. [How we review submissions](catalog/README.md#community-picks).",
             "",
             "If a guide helped, a star or a note about what to improve is always welcome. Thanks for visiting MeowRepoLab.",
             FOOTER_END,
         ]
     )
+    return footer
+
+
+def ensure_footer(readme_path: Path, footer: str, counts: str) -> None:
+    content = readme_path.read_text(encoding="utf-8").rstrip()
+    content = re.sub(r"(?m)^Explore [\d,]+ repositories across [\d,]+ numbered setup guides and [\d,]+ additional", counts, content)
     if FOOTER_START in content or FOOTER_END in content:
         if FOOTER_START not in content or FOOTER_END not in content:
             raise ValueError("README has an incomplete footer-anchor pair.")
@@ -402,8 +429,13 @@ def main() -> int:
                         issues.append(f"Duplicate {name}. Remove the discovery row when adding a guide.")
                     names.add(name)
             print(f"Directory: {len(names)} unique repositories including {len(rows)} guides.")
-        if not issues and not args.write and render_block(catalog, rows) not in readme_path.read_text(encoding="utf-8"):
-            issues.append("Category section is stale. Run update_catalog.py --write.")
+        counts = f"Explore {len(names):,} repositories across {len(rows):,} numbered setup guides and {len(names)-len(rows):,} additional"
+        if not issues and not args.write:
+            content = readme_path.read_text(encoding="utf-8")
+            if render_block(catalog, rows) not in content:
+                issues.append("Category section is stale. Run update_catalog.py --write.")
+            if render_footer(catalog, rows) not in content or counts not in content:
+                issues.append("Community Picks or repository counts are stale. Run update_catalog.py --write.")
         if issues:
             for issue in issues:
                 print(f"[FAIL] {issue}")
@@ -412,7 +444,7 @@ def main() -> int:
             catalog_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             replace_master_block(readme_path, render_master_block(catalog, rows))
             replace_category_block(readme_path, render_block(catalog, rows))
-            ensure_footer(readme_path)
+            ensure_footer(readme_path, render_footer(catalog, rows), counts)
             print(f"[OK] Updated {catalog_path.relative_to(hub_dir)} and README.md")
         else:
             print(f"[OK] {len(rows)} episodes each have exactly one valid category.")

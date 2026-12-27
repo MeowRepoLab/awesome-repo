@@ -1,6 +1,6 @@
 # 🐱 awesome-repo — Curated Developer Tools & Setup Guides
 
-Practical setup guides, verified install commands, and honest trade-offs for high-impact developer tools featured on **[MeowRepoLab](http://www.youtube.com/@MeowRepoLab)**. The collection includes open-source, fair-code, and source-available projects; always check each project's own license before adopting it.
+Practical setup guides and trade-offs for tools from **[MeowRepoLab](https://www.youtube.com/@MeowRepoLab)** and our community. The collection includes open-source, fair-code, and source-available projects. Check each project's license before adopting it.
 
 ### 🔍 Find a Repository From YouTube
 
@@ -8,7 +8,9 @@ Match the episode number or repository name mentioned on [MeowRepoLab](http://ww
 
 ## Explore more repositories
 
-Explore 1,000 repositories across 111 numbered setup guides and 889 additional [topic matches](catalog/README.md). The discovery lists link directly to upstream projects. Numbered setup guides follow below.
+Explore 1,001 repositories across 112 numbered setup guides and 889 additional [topic matches](catalog/README.md). The discovery lists link directly to upstream projects. Numbered setup guides follow below.
+
+[Community Picks](#community-picks) highlights reader suggestions we tried ourselves. Guide numbers identify entries even when there is no video yet.
 
 [AI and agents](catalog/discover/ai-models-agents.md) · [Developer tools](catalog/discover/developer-workflow-performance.md) · [Automation and apps](catalog/discover/automation-apps-workflows.md) · [Data and search](catalog/discover/data-search-knowledge.md) · [Infrastructure](catalog/discover/platform-infrastructure-security.md)
 
@@ -62,7 +64,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 
 <a id="category-developer-workflow-performance"></a>
 <details>
-<summary><strong>Developer Workflow & Performance</strong> — CLIs, frameworks, testing, terminals, and tools that make development faster (25 repos)</summary>
+<summary><strong>Developer Workflow & Performance</strong> — CLIs, frameworks, testing, terminals, and tools that make development faster (26 repos)</summary>
 
 | # | Repository | What It Does | Setup Folder |
 | :--- | :--- | :--- | :--- |
@@ -91,6 +93,7 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `100` | [avajs/ava](https://github.com/avajs/ava) (★ 20.8k) | Minimal Node.js test runner for fast test suites. | [📂 `./100-ava`](./100-ava/README.md) |
 | `110` | [pallets/click](https://github.com/pallets/click) (★ 17.9k) | Validate command line arguments and generate help text for Python scripts | [📂 `./110-click`](./110-click/README.md) |
 | `111` | [tqdm/tqdm](https://github.com/tqdm/tqdm) (★ 31.4k) | Display progress and estimated completion time for loops in Python terminals | [📂 `./111-tqdm`](./111-tqdm/README.md) |
+| `112` | [ThamaraiselvanS2005/prism](https://github.com/ThamaraiselvanS2005/prism) | Find clipped translations in browser layouts and mismatched placeholders in JSON files | [📂 `./112-prism`](./112-prism/README.md) |
 
 </details>
 
@@ -291,14 +294,21 @@ Use the compact topic lists to find a tool by job. Every repository remains in t
 | `109` | [python-pillow/Pillow](https://github.com/python-pillow/Pillow) (★ 14.1k) | Resize images to fit a bounding box while preserving their proportions | [📂 `./109-pillow`](./109-pillow/README.md) |
 | `110` | [pallets/click](https://github.com/pallets/click) (★ 17.9k) | Validate command line arguments and generate help text for Python scripts | [📂 `./110-click`](./110-click/README.md) |
 | `111` | [tqdm/tqdm](https://github.com/tqdm/tqdm) (★ 31.4k) | Display progress and estimated completion time for loops in Python terminals | [📂 `./111-tqdm`](./111-tqdm/README.md) |
+| `112` | [ThamaraiselvanS2005/prism](https://github.com/ThamaraiselvanS2005/prism) | Find clipped translations in browser layouts and mismatched placeholders in JSON files | [📂 `./112-prism`](./112-prism/README.md) |
 <!-- MEOWREPOLAB_TABLE_END -->
 
 <!-- MEOWREPOLAB_FOOTER_START -->
 ---
 
+## Community Picks
+
+Readers and maintainers suggested these tools. We reproduced the examples in each guide before listing them.
+
+- [#112 · ThamaraiselvanS2005/prism](./112-prism/README.md) — Find clipped translations in browser layouts and mismatched placeholders in JSON files. [Suggestion #21](https://github.com/MeowRepoLab/awesome-repo/issues/21)
+
 ## Suggest a Repository
 
-Found a developer tool worth featuring? [Open an issue with the repository link](https://github.com/MeowRepoLab/awesome-repo/issues/new?title=Repository%20suggestion).
+[Suggest a tool](https://github.com/MeowRepoLab/awesome-repo/issues/new?template=community-pick.md) with a small example and its expected result. [How we review submissions](catalog/README.md#community-picks).
 
 If a guide helped, a star or a note about what to improve is always welcome. Thanks for visiting MeowRepoLab.
 <!-- MEOWREPOLAB_FOOTER_END -->
